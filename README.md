@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/lorisffs/hebei-telecom-iptv/main/home-test.m3u
 ## 源的标记是什么意思
 
 - `★1 / ★2 …`：云端验活源。播放列表和视频分片都真实返回才给 ★。★ 多为海外中继源，云端活着不保证家里晚高峰不卡。
-- `★·新补`：2026-12-03 新抓取并云端验活的源；`待确认台标` 的请在家里确认播的确实是该频道。
+- `★n·1080p / ·720p / ·576p`：★ 后面的数字是该源的分辨率（优先取视频分片实测值，无实测时取播放列表声明值）。每台的 ★ 源已按分辨率从高到低排，1080p（1920×1080）在最前。标 `待确认台标` 的请在家里确认播的确实是该频道。
 - `◐半验活·家里试`：播放列表能返回、分片云端没验通，家里顺手试。
 - `百视/备·云端被拦家里试`：云端境外出口被拦或断开，云端判不了家里能否播，保留为后备。家里能播的会在下一版排到 ★ 前面。
 
@@ -46,8 +46,8 @@ https://raw.githubusercontent.com/lorisffs/hebei-telecom-iptv/main/home-test.m3u
 
 ## 文件一览
 
-- `hebei-telecom.m3u`：主清单，50 台 192 条源。
-- `home-test.m3u`：8 台家里测试小文件。
+- `hebei-telecom.m3u`：主清单，50 台 405 条源（2026-12-03 扩源版，每台最多 8 条，1080p 验活源排最前）。
+- `home-test.m3u`：8 台家里测试小文件（32 条，每台前几条为 1080p 验活源）。
 - `STATUS.md`：云端复检结果与每台验活数。
 - `sources.json`：机器可读的源状态（与 STATUS 同步）。
 - `tools/check.py`：复检脚本（仅标准库），验活标准为播放列表 + 分片双返回。
@@ -63,7 +63,7 @@ https://raw.githubusercontent.com/lorisffs/hebei-telecom-iptv/main/home-test.m3u
 
 ## 来源与说明
 
-- 主清单源池来自公开单播源整理与云端预筛；2026-12-03 新补源抓取自公开 Guovin 源池（cupid940322/iptv-playlist，2026-12-02 更新）。
+- 主清单源池来自公开单播源整理与云端预筛；2026-12-03 扩源抓取自多个公开聚合池（best-fan/iptv-sources、Guovin iptv-api、CCSH/IPTV、dickens0904/crab-tv-live、WangMCweijia/m3u-auto、gchust/iptv-daily、stonearro/iptv-playlist、doulinwan/aptv-live、hujingguang/ChinaIPTV、cupid940322/iptv-playlist），逐条云端验活并实测分辨率后并入，感谢各原作者。
 - 组播清单来自 akumajac/hebei-iptv（2025-10-04 更新，河北电信 0313 区域实测整理），感谢原作者。
 - 央视频服务来自 leeMK/yangshipin-iptv（GPL-3.0），本仓库只提供部署说明，不打包其代码。
 - 本仓库仅整理公开直播地址供个人学习与家庭观看，不提供、不存储任何节目内容；直播版权归各电视台与权利方所有。如有侵权，请联系删除对应地址。
