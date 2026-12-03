@@ -1,0 +1,1922 @@
+[
+  {
+    "channel": "CCTV1",
+    "label": "CCTV1 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.67,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV1",
+    "label": "CCTV1 ★2",
+    "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.62,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV1",
+    "label": "CCTV1 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv1hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 22.54,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV1",
+    "label": "CCTV1 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=001",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 1.39,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV2",
+    "label": "CCTV2 ★1",
+    "url": "http://192.151.150.154/live/cctv2hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.69,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV2",
+    "label": "CCTV2 ★2",
+    "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.63,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV2",
+    "label": "CCTV2 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv2hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 22.64,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV2",
+    "label": "CCTV2 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=002",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 1.38,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV3",
+    "label": "CCTV3 ★1",
+    "url": "http://107.150.60.122/live/cctv3hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.74,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV3",
+    "label": "CCTV3 ★2",
+    "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 2.0,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV3",
+    "label": "CCTV3 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv38m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 23.02,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV3",
+    "label": "CCTV3 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=003",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 1.37,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV4",
+    "label": "CCTV4 ★1",
+    "url": "http://107.150.60.122/live/cctv4hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.78,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV4",
+    "label": "CCTV4 ★2",
+    "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV4",
+    "label": "CCTV4 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv4hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 22.85,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV4",
+    "label": "CCTV4 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=004",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 1.42,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5",
+    "label": "CCTV5 ★1",
+    "url": "http://107.150.60.122/live/cctv5hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.64,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5",
+    "label": "CCTV5 ★2·新补",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": null,
+    "detail": "harvested 2026-12-03, segment ok",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5",
+    "label": "CCTV5 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv58m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.31,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5",
+    "label": "CCTV5 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=005",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.45,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5+",
+    "label": "CCTV5+ ★1",
+    "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "cloud_result": "cloud_alive",
+    "http": null,
+    "sec": 27.02,
+    "detail": "retry alive segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5+",
+    "label": "CCTV5+ ★2",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.78,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5+",
+    "label": "CCTV5+ ★3·新补待确认台标",
+    "url": "http://173.208.234.146/live/cctv5p.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": null,
+    "detail": "harvested 2026-12-03, segment ok; confirm channel logo at home",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5+",
+    "label": "CCTV5+ ★4·新补待确认台标",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": null,
+    "detail": "harvested 2026-12-03, segment ok; confirm channel logo at home",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5+",
+    "label": "CCTV5+ 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv5phd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.15,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV5+",
+    "label": "CCTV5+ 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=120",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.46,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV6",
+    "label": "CCTV6 ★1",
+    "url": "http://69.30.245.50/live/cctv6.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.7,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV6",
+    "label": "CCTV6 ★2",
+    "url": "http://198.204.228.26/live/cctv6hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.63,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV6",
+    "label": "CCTV6 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv6hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.93,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV6",
+    "label": "CCTV6 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=006",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.56,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV7",
+    "label": "CCTV7 ★1",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.25,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV7",
+    "label": "CCTV7 ★2",
+    "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.57,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV7",
+    "label": "CCTV7 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv7hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.94,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV7",
+    "label": "CCTV7 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=007",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.38,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV8",
+    "label": "CCTV8 ★1",
+    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.82,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV8",
+    "label": "CCTV8 ★2",
+    "url": "http://69.30.245.50/live/cctv8.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.68,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV8",
+    "label": "CCTV8 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv8hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.97,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV8",
+    "label": "CCTV8 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=008",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV9",
+    "label": "CCTV9 ★1",
+    "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV9",
+    "label": "CCTV9 ★2",
+    "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV9",
+    "label": "CCTV9 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv9hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.42,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV9",
+    "label": "CCTV9 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=009",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV10",
+    "label": "CCTV10 ★1",
+    "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.66,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV10",
+    "label": "CCTV10 ★2",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.78,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV10",
+    "label": "CCTV10 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv10hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.97,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV10",
+    "label": "CCTV10 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=010",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV11",
+    "label": "CCTV11 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.82,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV11",
+    "label": "CCTV11 ★2",
+    "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.64,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV11",
+    "label": "CCTV11 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv11hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.73,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV11",
+    "label": "CCTV11 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=011",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV12",
+    "label": "CCTV12 ★1",
+    "url": "http://107.150.60.122/live/cctv12hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.98,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV12",
+    "label": "CCTV12 ★2",
+    "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 2.18,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV12",
+    "label": "CCTV12 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv12hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.48,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV12",
+    "label": "CCTV12 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=012",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV13",
+    "label": "CCTV13 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.58,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV13",
+    "label": "CCTV13 ★2",
+    "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.94,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV13",
+    "label": "CCTV13 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv13xwhd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 22.1,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV13",
+    "label": "CCTV13 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=013",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.42,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV14",
+    "label": "CCTV14 ★1",
+    "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.64,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV14",
+    "label": "CCTV14 ★2",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.59,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV14",
+    "label": "CCTV14 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctvsehd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.71,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV14",
+    "label": "CCTV14 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=015",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV15",
+    "label": "CCTV15 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV15",
+    "label": "CCTV15 ★2",
+    "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.71,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV15",
+    "label": "CCTV15 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv15hd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.5,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV15",
+    "label": "CCTV15 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=060",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.36,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV16",
+    "label": "CCTV16 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.82,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV16",
+    "label": "CCTV16 ★2·新补",
+    "url": "http://173.208.234.146/live/cctv16.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": null,
+    "detail": "harvested 2026-12-03, segment ok",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV16",
+    "label": "CCTV16 ★3·新补",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": null,
+    "detail": "harvested 2026-12-03, segment ok",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV16",
+    "label": "CCTV16 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv16hd4k/15000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.75,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV16",
+    "label": "CCTV16 备·云端被拦家里试",
+    "url": "http://111.43.126.240:9003/hls/86/index.m3u8",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 20.19,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV4K",
+    "label": "CCTV4K ◐半验活·家里试",
+    "url": "https://epg.pw/stream/ac8062ec9484078061d3bef507c15a423ac57ae4144e3fcc4b0a198dd420f911.m3u8",
+    "cloud_result": "half",
+    "http": null,
+    "sec": 1.35,
+    "detail": "variant fetch failed",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "CCTV4K",
+    "label": "CCTV4K 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cctv4k/15000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.67,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖南卫视",
+    "label": "湖南卫视 ★1",
+    "url": "http://74.91.26.218:82/live/hnwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.74,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖南卫视",
+    "label": "湖南卫视 ★2",
+    "url": "http://107.150.60.122/live/hnwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.81,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖南卫视",
+    "label": "湖南卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=hunanwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.63,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖南卫视",
+    "label": "湖南卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=021",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.45,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "浙江卫视",
+    "label": "浙江卫视 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.6,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "浙江卫视",
+    "label": "浙江卫视 ★2",
+    "url": "http://107.150.60.122/live/zjwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.89,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "浙江卫视",
+    "label": "浙江卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=zjwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.81,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "浙江卫视",
+    "label": "浙江卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=028",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江苏卫视",
+    "label": "江苏卫视 ★1",
+    "url": "http://107.150.60.122/live/jswshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.65,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江苏卫视",
+    "label": "江苏卫视 ★2",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.91,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江苏卫视",
+    "label": "江苏卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=jswshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.28,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江苏卫视",
+    "label": "江苏卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=027",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东方卫视",
+    "label": "东方卫视 ★1",
+    "url": "http://107.150.60.122/live/dfwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.87,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东方卫视",
+    "label": "东方卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.07,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东方卫视",
+    "label": "东方卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=dfwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.06,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东方卫视",
+    "label": "东方卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=031",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "北京卫视",
+    "label": "北京卫视 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.53,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "北京卫视",
+    "label": "北京卫视 ★2",
+    "url": "http://107.150.60.122/live/bjwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.86,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "北京卫视",
+    "label": "北京卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=bjwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 22.39,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "北京卫视",
+    "label": "北京卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=030",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广东卫视",
+    "label": "广东卫视 ★1",
+    "url": "http://107.150.60.122/live/gdwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.81,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广东卫视",
+    "label": "广东卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.17,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广东卫视",
+    "label": "广东卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=gdwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.65,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广东卫视",
+    "label": "广东卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=053",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.49,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山东卫视",
+    "label": "山东卫视 ★1",
+    "url": "http://107.150.60.122/live/sdwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.76,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山东卫视",
+    "label": "山东卫视 ★2",
+    "url": "http://198.204.228.26/live/sdwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.72,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山东卫视",
+    "label": "山东卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=sdws8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.59,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山东卫视",
+    "label": "山东卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=029",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "安徽卫视",
+    "label": "安徽卫视 ★1",
+    "url": "http://107.150.60.122/live/ahwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.71,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "安徽卫视",
+    "label": "安徽卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 2.13,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "安徽卫视",
+    "label": "安徽卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=ahwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.25,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "安徽卫视",
+    "label": "安徽卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=034",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.47,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "四川卫视",
+    "label": "四川卫视 ★1",
+    "url": "http://107.150.60.122/live/scwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.53,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "四川卫视",
+    "label": "四川卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.1,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "四川卫视",
+    "label": "四川卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=scwshd/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.83,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "四川卫视",
+    "label": "四川卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=039",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.4,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河南卫视",
+    "label": "河南卫视 ★1",
+    "url": "http://107.150.60.122/live/hawshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.68,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河南卫视",
+    "label": "河南卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.12,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河南卫视",
+    "label": "河南卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=hnwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.81,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河南卫视",
+    "label": "河南卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=048",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖北卫视",
+    "label": "湖北卫视 ★1",
+    "url": "http://107.150.60.122/live/hbwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.67,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖北卫视",
+    "label": "湖北卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.15,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖北卫视",
+    "label": "湖北卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=hubeiws8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.02,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "湖北卫视",
+    "label": "湖北卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=050",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.36,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江西卫视",
+    "label": "江西卫视 ★1",
+    "url": "http://107.150.60.122/live/jxwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.0,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江西卫视",
+    "label": "江西卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.91,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江西卫视",
+    "label": "江西卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=jxws8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.01,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "江西卫视",
+    "label": "江西卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=051",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.41,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "辽宁卫视",
+    "label": "辽宁卫视 ★1",
+    "url": "http://107.150.60.122/live/lnwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.69,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "辽宁卫视",
+    "label": "辽宁卫视 ★2",
+    "url": "http://198.204.228.26/live/lnwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.68,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "辽宁卫视",
+    "label": "辽宁卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=lnwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 22.0,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "辽宁卫视",
+    "label": "辽宁卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=045",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.42,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "黑龙江卫视",
+    "label": "黑龙江卫视 ★1",
+    "url": "http://107.150.60.122/live/hljwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.65,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "黑龙江卫视",
+    "label": "黑龙江卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.18,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "黑龙江卫视",
+    "label": "黑龙江卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=hljwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.78,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "黑龙江卫视",
+    "label": "黑龙江卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=047",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.46,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "吉林卫视",
+    "label": "吉林卫视 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.62,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "吉林卫视",
+    "label": "吉林卫视 ★2",
+    "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.81,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "吉林卫视",
+    "label": "吉林卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=jlwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.3,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "吉林卫视",
+    "label": "吉林卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=046",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.4,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河北卫视",
+    "label": "河北卫视 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.78,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河北卫视",
+    "label": "河北卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.57,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河北卫视",
+    "label": "河北卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=hbwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.36,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "河北卫视",
+    "label": "河北卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=043",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.39,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山西卫视",
+    "label": "山西卫视 ★1",
+    "url": "http://107.150.60.122/live/sxwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.65,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山西卫视",
+    "label": "山西卫视 ★2",
+    "url": "http://204.12.221.218:8181/3m1080p/sxws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.91,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "山西卫视",
+    "label": "山西卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=044",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.45,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "陕西卫视",
+    "label": "陕西卫视 ★1",
+    "url": "http://107.150.60.122/live/snwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.66,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "陕西卫视",
+    "label": "陕西卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.04,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "陕西卫视",
+    "label": "陕西卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=049",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.39,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "甘肃卫视",
+    "label": "甘肃卫视 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.66,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "甘肃卫视",
+    "label": "甘肃卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "甘肃卫视",
+    "label": "甘肃卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=gswshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.02,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "甘肃卫视",
+    "label": "甘肃卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=035",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.75,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "青海卫视",
+    "label": "青海卫视 ★1",
+    "url": "http://107.150.60.122/live/qhws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.93,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "青海卫视",
+    "label": "青海卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.0,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "青海卫视",
+    "label": "青海卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=036",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.42,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "宁夏卫视",
+    "label": "宁夏卫视 ★1",
+    "url": "http://198.204.228.26/live/nxws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.72,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "宁夏卫视",
+    "label": "宁夏卫视 ★2",
+    "url": "http://107.150.60.122/live/nxws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.65,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "宁夏卫视",
+    "label": "宁夏卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=017",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.74,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "新疆卫视",
+    "label": "新疆卫视 ★1",
+    "url": "http://107.150.60.122/live/xjws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.91,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "新疆卫视",
+    "label": "新疆卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.89,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "新疆卫视",
+    "label": "新疆卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=062",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.47,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "云南卫视",
+    "label": "云南卫视 ★1",
+    "url": "http://192.151.150.154/live/ynwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.76,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "云南卫视",
+    "label": "云南卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.13,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "云南卫视",
+    "label": "云南卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=ynwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.19,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "云南卫视",
+    "label": "云南卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=040",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.46,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "贵州卫视",
+    "label": "贵州卫视 ★1",
+    "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.75,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "贵州卫视",
+    "label": "贵州卫视 ★2",
+    "url": "http://107.150.60.122/live/gzwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.58,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "贵州卫视",
+    "label": "贵州卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=gzwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.83,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "贵州卫视",
+    "label": "贵州卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=041",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广西卫视",
+    "label": "广西卫视 ★1",
+    "url": "http://107.150.60.122/live/gxwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.78,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广西卫视",
+    "label": "广西卫视 ★2",
+    "url": "http://198.204.228.26/live/gxwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.09,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广西卫视",
+    "label": "广西卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=gxwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.79,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "广西卫视",
+    "label": "广西卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=054",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.44,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "海南卫视",
+    "label": "海南卫视 ★1",
+    "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.84,
+    "detail": "segment 262144B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "海南卫视",
+    "label": "海南卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=hainanwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.1,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "重庆卫视",
+    "label": "重庆卫视 ★1",
+    "url": "http://107.150.60.122/live/cqwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.75,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "重庆卫视",
+    "label": "重庆卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.98,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "重庆卫视",
+    "label": "重庆卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=cqws8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.02,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "重庆卫视",
+    "label": "重庆卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=033",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.53,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "天津卫视",
+    "label": "天津卫视 ★1",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.25,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "天津卫视",
+    "label": "天津卫视 ★2",
+    "url": "http://107.150.60.122/live/tjwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.67,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "天津卫视",
+    "label": "天津卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=tjwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.52,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "天津卫视",
+    "label": "天津卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=032",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.43,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "深圳卫视",
+    "label": "深圳卫视 ★1",
+    "url": "http://107.150.60.122/live/szwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.62,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "深圳卫视",
+    "label": "深圳卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "深圳卫视",
+    "label": "深圳卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=szwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.98,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "深圳卫视",
+    "label": "深圳卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=055",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.46,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东南卫视",
+    "label": "东南卫视 ★1",
+    "url": "http://107.150.60.122/live/dnwshd.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.58,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东南卫视",
+    "label": "东南卫视 ★2",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.64,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "东南卫视",
+    "label": "东南卫视 百视·云端被拦家里试",
+    "url": "https://live.v1.mk/api/bestv.php?id=dnwshd8m/8000000",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 21.1,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "西藏卫视",
+    "label": "西藏卫视 ★1",
+    "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.79,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "西藏卫视",
+    "label": "西藏卫视 ★2",
+    "url": "http://107.150.60.122/live/xzws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.96,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "西藏卫视",
+    "label": "西藏卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=063",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.41,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "内蒙古卫视",
+    "label": "内蒙古卫视 ★1",
+    "url": "http://107.150.60.122/live/nmgws.m3u8",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 0.92,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "内蒙古卫视",
+    "label": "内蒙古卫视 ★2",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+    "cloud_result": "cloud_alive",
+    "http": 206,
+    "sec": 1.12,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "内蒙古卫视",
+    "label": "内蒙古卫视 备·云端被拦家里试",
+    "url": "http://tv.cnbeijing.xyz/tvnx.php?id=042",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 0.49,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  },
+  {
+    "channel": "内蒙古卫视",
+    "label": "内蒙古卫视 备·云端被拦家里试",
+    "url": "http://218.92.209.33/padlive1-cnc.wasu.cn/nmgws/z.m3u8",
+    "cloud_result": "blocked_cloud",
+    "http": null,
+    "sec": 20.2,
+    "detail": "Remote end closed connection without response",
+    "checked_at": "2026-12-03"
+  }
+]
