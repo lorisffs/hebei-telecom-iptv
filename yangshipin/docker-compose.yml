@@ -1,0 +1,9 @@
+services:
+  yangshipin-iptv:
+    build: https://github.com/leeMK/yangshipin-iptv.git
+    container_name: yangshipin-iptv
+    ports:
+      - "1910:1910"
+    environment:
+      - YSP_PORT=1910
+    restart: unless-stopped
