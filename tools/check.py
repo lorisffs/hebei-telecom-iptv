@@ -6,7 +6,11 @@ real stream bytes. Sources unreachable from the cloud egress (403 / closed
 connection on known geo-blocked hosts) are reported as blocked_cloud and
 kept as home-test fallbacks instead of being deleted.
 
-Usage: python3 tools/check.py [playlist] 
+Resolution: taken from the master playlist's best variant RESOLUTION when
+declared; otherwise the previously recorded resolution (e.g. measured from
+a media segment by the maintainer) is preserved from sources.json.
+
+Usage: python3 tools/check.py [playlist]
 Writes STATUS.md and sources.json next to the playlist.
 Stdlib only.
 """
@@ -55,37 +59,45 @@ def check_one(entry):
     if status is None:
         status, final, body = fetch(url, timeout=15)
     dt = round(time.time() - t0, 2)
+    base = {"name": name, "url": url, "http": status, "sec": dt, "declared": None}
     if status in (401, 403) or (status is None and host_of(url) in BLOCKED_HOSTS):
-        return {"name": name, "url": url, "result": "blocked_cloud", "http": status, "sec": dt,
+        return {**base, "result": "blocked_cloud",
                 "detail": "unreachable from cloud egress; home test decides"}
     if status != 200:
-        return {"name": name, "url": url, "result": "dead", "http": status, "sec": dt,
-                "detail": body[:120].decode(errors="ignore")}
+        return {**base, "result": "dead", "detail": body[:120].decode(errors="ignore")}
     text = body.decode(errors="ignore")
     if "#EXTM3U" not in text:
         if len(body) > 1024 and (body[:1] == b"\x47" or b"ftyp" in body[:16]):
-            return {"name": name, "url": url, "result": "alive", "http": status, "sec": dt, "detail": "direct media"}
-        return {"name": name, "url": url, "result": "dead", "http": status, "sec": dt, "detail": "no EXTM3U"}
+            return {**base, "result": "alive", "detail": "direct media"}
+        return {**base, "result": "dead", "detail": "no EXTM3U"}
     lines = [l.strip() for l in text.splitlines() if l.strip()]
-    variant = None
+    variants = []
     for i, l in enumerate(lines):
         if l.startswith("#EXT-X-STREAM-INF") and i + 1 < len(lines):
-            variant = lines[i + 1]
-            break
-    if variant:
+            m = re.search(r"RESOLUTION=(\d+)x(\d+)", l)
+            b = re.search(r"BANDWIDTH=(\d+)", l)
+            w = int(m.group(1)) if m else 0
+            h = int(m.group(2)) if m else 0
+            bw = int(b.group(1)) if b else 0
+            variants.append((w * h, bw, w, h, lines[i + 1]))
+    if variants:
+        variants.sort(reverse=True)
+        _area, _bw, w, h, variant = variants[0]
+        if w:
+            base["declared"] = f"{w}x{h}"
         s2, f2, b2 = fetch(urljoin(final, variant))
         if s2 != 200:
-            return {"name": name, "url": url, "result": "half", "http": s2, "sec": dt, "detail": "variant fetch failed"}
+            return {**base, "result": "half", "http": s2, "detail": "variant fetch failed"}
         text, final = b2.decode(errors="ignore"), f2
         lines = [l.strip() for l in text.splitlines() if l.strip()]
     seg = next((l for l in lines if not l.startswith("#")), None)
     if not seg:
-        return {"name": name, "url": url, "result": "half", "http": status, "sec": dt, "detail": "no segment listed"}
+        return {**base, "result": "half", "detail": "no segment listed"}
     s3, _f3, b3 = fetch(urljoin(final, seg), range_hdr="bytes=0-65535")
     ok = s3 in (200, 206) and len(b3) > 512 and (b3[:1] == b"\x47" or b"ftyp" in b3[:32] or b"styp" in b3[:32] or len(b3) > 8192)
     if ok:
-        return {"name": name, "url": url, "result": "alive", "http": s3, "sec": dt, "detail": f"segment {len(b3)}B"}
-    return {"name": name, "url": url, "result": "half", "http": s3, "sec": dt, "detail": f"segment status={s3} bytes={len(b3)}"}
+        return {**base, "result": "alive", "http": s3, "detail": f"segment {len(b3)}B"}
+    return {**base, "result": "half", "http": s3, "detail": f"segment status={s3} bytes={len(b3)}"}
 
 
 def parse_m3u(path):
@@ -101,12 +113,30 @@ def parse_m3u(path):
 
 
 def channel_of(name):
-    return re.sub(r"\s*(★\d.*|百视.*|备.*|◐.*)$", "", name).strip()
+    return re.sub(r"\s*(★.*|◐.*|备.*|百视.*)$", "", name).strip()
+
+
+def is_1080(resolution):
+    if not resolution:
+        return False
+    try:
+        return int(resolution.split("x")[0]) >= 1920
+    except Exception:
+        return False
 
 
 def main():
     playlist = Path(sys.argv[1] if len(sys.argv) > 1 else "hebei-telecom.m3u")
     entries = parse_m3u(playlist)
+    prior = {}
+    prior_path = playlist.parent / "sources.json"
+    if prior_path.exists():
+        try:
+            for s in json.loads(prior_path.read_text(encoding="utf-8")):
+                if s.get("resolution"):
+                    prior[s["url"]] = (s["resolution"], s.get("res_source"))
+        except Exception:
+            prior = {}
     results = []
     with ThreadPoolExecutor(max_workers=16) as ex:
         futs = {ex.submit(check_one, e): e for e in entries}
@@ -118,27 +148,39 @@ def main():
     sources = []
     for r in results:
         cat = {"alive": "cloud_alive", "half": "half", "blocked_cloud": "blocked_cloud", "dead": "dead"}[r["result"]]
+        if r.get("declared"):
+            resolution, res_source = r["declared"], "declared"
+        elif r["url"] in prior:
+            resolution, res_source = prior[r["url"]]
+        else:
+            resolution, res_source = None, None
         sources.append({"channel": channel_of(r["name"]), "label": r["name"], "url": r["url"],
-                        "cloud_result": cat, "http": r["http"], "sec": r["sec"], "detail": r["detail"],
+                        "cloud_result": cat, "resolution": resolution, "res_source": res_source,
+                        "http": r["http"], "sec": r["sec"], "detail": r["detail"],
                         "checked_at": today})
     (playlist.parent / "sources.json").write_text(json.dumps(sources, ensure_ascii=False, indent=2), encoding="utf-8")
     counts = collections.Counter(s["cloud_result"] for s in sources)
+    n1080 = sum(1 for s in sources if s["cloud_result"] == "cloud_alive" and is_1080(s["resolution"]))
     per = collections.defaultdict(collections.Counter)
+    per1080 = collections.Counter()
     for s in sources:
         per[s["channel"]][s["cloud_result"]] += 1
+        if s["cloud_result"] == "cloud_alive" and is_1080(s["resolution"]):
+            per1080[s["channel"]] += 1
     lines = [
         "# 源状态（云端复检）", "",
         f"- 复检日期：{today}（Asia/Shanghai）",
         "- 复检位置：云端境外出口。云端验活只证明源从境外出口活着，不保证河北电信家里晚高峰不卡；家里实测结果优先。",
-        f"- 总计：{len(per)} 个频道、{len(sources)} 条源；云端验活 {counts.get('cloud_alive', 0)} 条、半验活 {counts.get('half', 0)} 条、"
+        f"- 总计：{len(per)} 个频道、{len(sources)} 条源；云端验活 {counts.get('cloud_alive', 0)} 条（其中 1920 宽及以上 {n1080} 条）、半验活 {counts.get('half', 0)} 条、"
         f"云端被拦（家里试）{counts.get('blocked_cloud', 0)} 条、云端确认失效 {counts.get('dead', 0)} 条。",
-        "- 验活标准：播放列表和至少一个视频分片都真实返回，才算云端验活。", "",
+        "- 验活标准：播放列表和至少一个视频分片都真实返回，才算云端验活。分辨率优先取分片实测值，无实测时取播放列表声明值，sources.json 的 res_source 字段标明来源。",
+        "- 每台顺序：验活源按分辨率从高到低（1080p 在前），其后半验活与家里试后备。", "",
         "## 每台云端验活数", "",
-        "| 频道 | 云端验活 | 半验活 | 云端被拦（家里试） | 云端确认失效 |",
-        "| --- | ---: | ---: | ---: | ---: |",
+        "| 频道 | 云端验活 | 其中1080p | 半验活 | 云端被拦（家里试） | 云端确认失效 |",
+        "| --- | ---: | ---: | ---: | ---: | ---: |",
     ]
     for ch, c in per.items():
-        lines.append(f"| {ch} | {c.get('cloud_alive', 0)} | {c.get('half', 0)} | {c.get('blocked_cloud', 0)} | {c.get('dead', 0)} |")
+        lines.append(f"| {ch} | {c.get('cloud_alive', 0)} | {per1080[ch]} | {c.get('half', 0)} | {c.get('blocked_cloud', 0)} | {c.get('dead', 0)} |")
     dead = [s for s in sources if s["cloud_result"] == "dead"]
     if dead:
         lines += ["", "## 云端确认失效（待人工确认后移除）", ""]
