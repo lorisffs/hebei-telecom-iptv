@@ -1,178 +1,100 @@
-# 源状态（云端复检）
+# 源状态（v5：台标全量核查更正版）
 
-- 复检日期：2026-12-07（Asia/Shanghai）
+- 复检日期：2026-12-07（Asia/Shanghai），v5
+- 本版起因：家里实测发现有源频道对不上（标 CCTV6 播 CCTV5 画面）。已对 v4 全部 405 条源逐条抽帧看台标核查：33 条标错频道，已移到正确频道；117 条已死/画面损坏/测试画面，已删除；12 个台源太少，按同 ID 规则补抓候选并逐条抽帧验台标后补入。
+- 核查方法：云端抽帧看画面台标（CCTV 角标/卫视台标），台标对不上的一律按实际频道归位或删除。台标验过的排前面；少数抽帧失败但云端验活的源排在每台最后，sources.json 里标 identity=unverified。CCTV4K 的源台标云端看不清，暂保留原 5 条（均为 1080p，非真 4K）。
 - 复检位置：云端境外出口。云端验活只证明源从境外出口活着，不保证河北电信家里晚高峰不卡；家里实测结果优先。
-- 总计：51 个频道、405 条源；云端验活 284 条（其中 1920 宽及以上 224 条）、半验活 9 条、云端被拦（家里试）4 条、云端确认失效 108 条。
-- 验活标准：播放列表和至少一个视频分片都真实返回，才算云端验活。分辨率优先取分片实测值，无实测时取播放列表声明值，sources.json 的 res_source 字段标明来源。
-- 每台顺序：验活源按分辨率从高到低（1080p 在前），其后半验活与家里试后备。
+- 总计：51 个频道、323 条源。CCTV1–16 每台至少 3 条（CCTV16 最少：2 条验台标 + 1 条未验，奥林匹克频道公开源本身就少）。
+- 显示名与节目单：与 v4 相同，干净显示名、tvg-id/tvg-name 与节目单对齐；主 https://live.fanmingming.cn/e.xml，备 https://epg.112114.xyz/pp.xml，头部双写。
 
-## 每台云端验活数
+## 每台源数（v5）
 
-| 频道 | 云端验活 | 其中1080p | 半验活 | 云端被拦（家里试） | 云端确认失效 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| CCTV1 | 5 | 5 | 0 | 0 | 3 |
-| CCTV2 | 4 | 4 | 0 | 0 | 4 |
-| CCTV3 | 7 | 7 | 0 | 0 | 1 |
-| CCTV4 | 5 | 5 | 0 | 0 | 3 |
-| CCTV5 | 6 | 6 | 0 | 0 | 2 |
-| CCTV6 | 6 | 6 | 0 | 0 | 2 |
-| CCTV7 | 6 | 6 | 0 | 0 | 2 |
-| CCTV8 | 6 | 6 | 0 | 0 | 2 |
-| CCTV9 | 7 | 7 | 0 | 0 | 1 |
-| CCTV10 | 4 | 4 | 0 | 0 | 4 |
-| CCTV11 | 3 | 3 | 2 | 0 | 3 |
-| CCTV12 | 6 | 6 | 0 | 0 | 2 |
-| CCTV13 | 6 | 6 | 0 | 0 | 2 |
-| CCTV14 | 6 | 6 | 0 | 0 | 2 |
-| CCTV15 | 7 | 7 | 0 | 0 | 1 |
-| CCTV16 | 7 | 7 | 0 | 1 | 0 |
-| CCTV17 | 5 | 5 | 0 | 0 | 3 |
-| CCTV5+ | 6 | 6 | 1 | 0 | 1 |
-| CCTV4K | 3 | 3 | 1 | 1 | 0 |
-| 湖南卫视 | 7 | 6 | 0 | 0 | 1 |
-| 浙江卫视 | 5 | 4 | 1 | 0 | 2 |
-| 江苏卫视 | 6 | 4 | 0 | 0 | 2 |
-| 东方卫视 | 6 | 6 | 0 | 0 | 2 |
-| 北京卫视 | 5 | 2 | 0 | 0 | 3 |
-| 广东卫视 | 6 | 3 | 0 | 0 | 2 |
-| 山东卫视 | 5 | 5 | 0 | 0 | 3 |
-| 安徽卫视 | 5 | 3 | 0 | 0 | 3 |
-| 四川卫视 | 2 | 2 | 0 | 0 | 6 |
-| 河南卫视 | 7 | 3 | 0 | 0 | 1 |
-| 湖北卫视 | 6 | 3 | 0 | 0 | 2 |
-| 江西卫视 | 5 | 5 | 0 | 0 | 3 |
-| 辽宁卫视 | 6 | 5 | 0 | 0 | 2 |
-| 黑龙江卫视 | 5 | 5 | 0 | 0 | 3 |
-| 吉林卫视 | 7 | 3 | 0 | 0 | 1 |
-| 河北卫视 | 4 | 4 | 0 | 0 | 4 |
-| 山西卫视 | 5 | 1 | 0 | 0 | 3 |
-| 陕西卫视 | 4 | 2 | 0 | 0 | 4 |
-| 甘肃卫视 | 7 | 5 | 0 | 0 | 1 |
-| 青海卫视 | 7 | 2 | 0 | 0 | 1 |
-| 宁夏卫视 | 7 | 4 | 0 | 0 | 1 |
-| 新疆卫视 | 6 | 3 | 1 | 0 | 1 |
-| 云南卫视 | 4 | 2 | 0 | 0 | 4 |
-| 贵州卫视 | 6 | 2 | 0 | 0 | 2 |
-| 广西卫视 | 7 | 5 | 0 | 0 | 1 |
-| 海南卫视 | 4 | 4 | 2 | 1 | 1 |
-| 重庆卫视 | 4 | 4 | 0 | 0 | 4 |
-| 天津卫视 | 5 | 4 | 1 | 0 | 2 |
-| 深圳卫视 | 7 | 6 | 0 | 0 | 1 |
-| 东南卫视 | 5 | 4 | 0 | 1 | 2 |
-| 西藏卫视 | 7 | 5 | 0 | 0 | 1 |
-| 内蒙古卫视 | 7 | 3 | 0 | 0 | 1 |
+| 频道 | 源总数 | 验台标 | 其中1080p | 台标未验（排最后） |
+| --- | ---: | ---: | ---: | ---: |
+| CCTV1 | 8 | 6 | 8 | 2 |
+| CCTV2 | 8 | 8 | 3 | 0 |
+| CCTV3 | 7 | 6 | 7 | 1 |
+| CCTV4 | 5 | 5 | 5 | 0 |
+| CCTV5 | 6 | 6 | 6 | 0 |
+| CCTV6 | 4 | 4 | 4 | 0 |
+| CCTV7 | 6 | 4 | 6 | 2 |
+| CCTV8 | 4 | 4 | 4 | 0 |
+| CCTV9 | 8 | 8 | 8 | 0 |
+| CCTV10 | 4 | 4 | 4 | 0 |
+| CCTV11 | 7 | 6 | 7 | 1 |
+| CCTV12 | 5 | 4 | 5 | 1 |
+| CCTV13 | 5 | 4 | 5 | 1 |
+| CCTV14 | 8 | 8 | 3 | 0 |
+| CCTV15 | 8 | 8 | 8 | 0 |
+| CCTV16 | 3 | 2 | 1 | 1 |
+| CCTV17 | 4 | 4 | 4 | 0 |
+| CCTV5+ | 8 | 8 | 8 | 0 |
+| CCTV4K | 5 | 0 | 4 | 5 |
+| 湖南卫视 | 6 | 4 | 3 | 2 |
+| 浙江卫视 | 8 | 7 | 7 | 1 |
+| 江苏卫视 | 7 | 5 | 4 | 2 |
+| 东方卫视 | 7 | 6 | 7 | 1 |
+| 北京卫视 | 5 | 4 | 2 | 1 |
+| 广东卫视 | 7 | 6 | 4 | 1 |
+| 山东卫视 | 5 | 4 | 5 | 1 |
+| 安徽卫视 | 8 | 8 | 2 | 0 |
+| 四川卫视 | 8 | 8 | 2 | 0 |
+| 河南卫视 | 8 | 7 | 4 | 1 |
+| 湖北卫视 | 8 | 8 | 1 | 0 |
+| 江西卫视 | 5 | 4 | 5 | 1 |
+| 辽宁卫视 | 8 | 8 | 8 | 0 |
+| 黑龙江卫视 | 8 | 7 | 1 | 1 |
+| 吉林卫视 | 6 | 6 | 2 | 0 |
+| 河北卫视 | 8 | 8 | 0 | 0 |
+| 山西卫视 | 5 | 5 | 1 | 0 |
+| 陕西卫视 | 4 | 4 | 2 | 0 |
+| 甘肃卫视 | 7 | 4 | 5 | 3 |
+| 青海卫视 | 7 | 6 | 2 | 1 |
+| 宁夏卫视 | 7 | 5 | 4 | 2 |
+| 新疆卫视 | 5 | 5 | 2 | 0 |
+| 云南卫视 | 8 | 8 | 1 | 0 |
+| 贵州卫视 | 8 | 8 | 2 | 0 |
+| 广西卫视 | 5 | 4 | 3 | 1 |
+| 海南卫视 | 5 | 2 | 4 | 3 |
+| 重庆卫视 | 4 | 4 | 4 | 0 |
+| 天津卫视 | 6 | 4 | 5 | 2 |
+| 深圳卫视 | 6 | 4 | 5 | 2 |
+| 东南卫视 | 8 | 8 | 2 | 0 |
+| 西藏卫视 | 6 | 5 | 4 | 1 |
+| 内蒙古卫视 | 7 | 7 | 3 | 0 |
 
-## 云端确认失效（待人工确认后移除）
+## v4 标错频道明细（已归位）
 
-- CCTV1：<urlopen error timed out>
-- CCTV1：<urlopen error timed out>
-- CCTV1：no EXTM3U
-- CCTV2：<urlopen error timed out>
-- CCTV2：<urlopen error timed out>
-- CCTV2：<urlopen error timed out>
-- CCTV2：no EXTM3U
-- CCTV3：no EXTM3U
-- CCTV4：<urlopen error timed out>
-- CCTV4：<urlopen error timed out>
-- CCTV4：no EXTM3U
-- CCTV5：<urlopen error timed out>
-- CCTV5：no EXTM3U
-- CCTV6：<urlopen error timed out>
-- CCTV6：no EXTM3U
-- CCTV7：<urlopen error timed out>
-- CCTV7：no EXTM3U
-- CCTV8：<urlopen error timed out>
-- CCTV8：no EXTM3U
-- CCTV9：no EXTM3U
-- CCTV10：<urlopen error timed out>
-- CCTV10：<urlopen error timed out>
-- CCTV10：<urlopen error timed out>
-- CCTV10：no EXTM3U
-- CCTV11：<urlopen error timed out>
-- CCTV11：<urlopen error timed out>
-- CCTV11：no EXTM3U
-- CCTV12：<urlopen error timed out>
-- CCTV12：no EXTM3U
-- CCTV13：<urlopen error timed out>
-- CCTV13：no EXTM3U
-- CCTV14：<html>
-<head><title>404 Not Found</title></head>
-<body bgcolor="white">
-<center><h1>404 Not Found</h1></center>
-<hr>
-- CCTV14：no EXTM3U
-- CCTV15：no EXTM3U
-- CCTV17：<urlopen error timed out>
-- CCTV17：<urlopen error timed out>
-- CCTV17：<urlopen error timed out>
-- CCTV5+：no EXTM3U
-- 湖南卫视：no EXTM3U
-- 浙江卫视：<urlopen error timed out>
-- 浙江卫视：no EXTM3U
-- 江苏卫视：'ascii' codec can't encode characters in position 17-20: ordinal not in range(128)
-- 江苏卫视：no EXTM3U
-- 东方卫视：<urlopen error timed out>
-- 东方卫视：no EXTM3U
-- 北京卫视：<urlopen error timed out>
-- 北京卫视：timed out
-- 北京卫视：no EXTM3U
-- 广东卫视：<urlopen error timed out>
-- 广东卫视：no EXTM3U
-- 山东卫视：<urlopen error timed out>
-- 山东卫视：<urlopen error timed out>
-- 山东卫视：no EXTM3U
-- 安徽卫视：<urlopen error timed out>
-- 安徽卫视：<urlopen error timed out>
-- 安徽卫视：no EXTM3U
-- 四川卫视：<urlopen error [Errno 111] Connection refused>
-- 四川卫视：<urlopen error timed out>
-- 四川卫视：<urlopen error timed out>
-- 四川卫视：<urlopen error timed out>
-- 四川卫视：<urlopen error timed out>
-- 四川卫视：no EXTM3U
-- 河南卫视：no EXTM3U
-- 湖北卫视：<urlopen error timed out>
-- 湖北卫视：no EXTM3U
-- 江西卫视：<urlopen error timed out>
-- 江西卫视：'ascii' codec can't encode characters in position 17-20: ordinal not in range(128)
-- 江西卫视：no EXTM3U
-- 辽宁卫视：<urlopen error timed out>
-- 辽宁卫视：no EXTM3U
-- 黑龙江卫视：<urlopen error timed out>
-- 黑龙江卫视：<urlopen error timed out>
-- 黑龙江卫视：no EXTM3U
-- 吉林卫视：no EXTM3U
-- 河北卫视：<urlopen error timed out>
-- 河北卫视：<urlopen error timed out>
-- 河北卫视：<urlopen error timed out>
-- 河北卫视：no EXTM3U
-- 山西卫视：<urlopen error timed out>
-- 山西卫视：timed out
-- 山西卫视：no EXTM3U
-- 陕西卫视：'ascii' codec can't encode characters in position 17-20: ordinal not in range(128)
-- 陕西卫视：<urlopen error timed out>
-- 陕西卫视：<urlopen error timed out>
-- 陕西卫视：no EXTM3U
-- 甘肃卫视：no EXTM3U
-- 青海卫视：no EXTM3U
-- 宁夏卫视：no EXTM3U
-- 新疆卫视：no EXTM3U
-- 云南卫视：<urlopen error timed out>
-- 云南卫视：<urlopen error timed out>
-- 云南卫视：<urlopen error timed out>
-- 云南卫视：no EXTM3U
-- 贵州卫视：<urlopen error timed out>
-- 贵州卫视：no EXTM3U
-- 广西卫视：no EXTM3U
-- 海南卫视：<urlopen error timed out>
-- 重庆卫视：<urlopen error timed out>
-- 重庆卫视：<urlopen error timed out>
-- 重庆卫视：<urlopen error timed out>
-- 重庆卫视：no EXTM3U
-- 天津卫视：<urlopen error [Errno 111] Connection refused>
-- 天津卫视：no EXTM3U
-- 深圳卫视：no EXTM3U
-- 东南卫视：<urlopen error timed out>
-- 东南卫视：<urlopen error timed out>
-- 西藏卫视：no EXTM3U
-- 内蒙古卫视：no EXTM3U
+- CCTV2#4 → 实际是 CCTV1
+- CCTV5#3 → 实际是 CCTV5+
+- CCTV5#5 → 实际是 CCTV5+
+- CCTV6#2 → 实际是 CCTV5
+- CCTV6#3 → 实际是 CCTV5
+- CCTV6#6 → 实际是 辽宁卫视
+- CCTV6#7 → 实际是 辽宁卫视
+- CCTV7#3 → 实际是 CCTV6
+- CCTV7#4 → 实际是 CCTV6
+- CCTV8#4 → 实际是 CCTV7
+- CCTV8#5 → 实际是 CCTV7
+- CCTV12#6 → 实际是 CCTV11
+- CCTV12#7 → 实际是 CCTV11
+- CCTV13#4 → 实际是 CCTV12
+- CCTV13#5 → 实际是 CCTV12
+- CCTV13#7 → 实际是 辽宁卫视
+- CCTV14#6 → 实际是 CCTV13
+- CCTV14#7 → 实际是 CCTV13
+- CCTV15#4 → 实际是 CCTV14
+- CCTV16#1 → 实际是 CCTV5+
+- CCTV16#2 → 实际是 CCTV15
+- CCTV16#3 → 实际是 CCTV15
+- CCTV16#5 → 实际是 CCTV15
+- CCTV16#6 → 实际是 浙江卫视
+- CCTV16#7 → 实际是 CCTV1
+- CCTV17#7 → 实际是 广东卫视
+- 黑龙江卫视#6 → 实际是 河南卫视
+- 新疆卫视#4 → 实际是 CCTV1
+- 海南卫视#5 → 实际是 CCTV9
+- 海南卫视#6 → 实际是 CCTV9
+- 东南卫视#3 → 实际是 江苏卫视
+- 东南卫视#4 → 实际是 东方卫视
+- 西藏卫视#5 → 实际是 浙江卫视
