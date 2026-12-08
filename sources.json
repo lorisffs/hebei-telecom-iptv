@@ -22,16 +22,6 @@
  {
   "channel": "CCTV1",
   "line": 3,
-  "url": "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV1",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV1",
-  "line": 4,
   "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -41,7 +31,7 @@
  },
  {
   "channel": "CCTV1",
-  "line": 5,
+  "line": 4,
   "url": "http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -51,31 +41,31 @@
  },
  {
   "channel": "CCTV1",
-  "line": 6,
-  "url": "http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV1",
-  "origin": "best-fan",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV1",
-  "line": 7,
+  "line": 5,
   "url": "http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV1",
   "origin": "dickens0904/crab-tv-live:merged.m3u",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "CCTV1",
-  "line": 8,
+  "line": 6,
   "url": "http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV1",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV1",
+  "line": 7,
+  "url": "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV1",
   "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
@@ -172,16 +162,6 @@
  {
   "channel": "CCTV3",
   "line": 2,
-  "url": "http://60.187.246.34:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV3",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV3",
-  "line": 3,
   "url": "http://110.53.235.13:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -191,7 +171,7 @@
  },
  {
   "channel": "CCTV3",
-  "line": 4,
+  "line": 3,
   "url": "http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -201,7 +181,7 @@
  },
  {
   "channel": "CCTV3",
-  "line": 5,
+  "line": 4,
   "url": "http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -211,7 +191,7 @@
  },
  {
   "channel": "CCTV3",
-  "line": 6,
+  "line": 5,
   "url": "http://121.57.88.206:898/hls/3/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -221,12 +201,22 @@
  },
  {
   "channel": "CCTV3",
-  "line": 7,
+  "line": 6,
   "url": "http://222.223.41.27:8888/hls/3/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV3",
   "origin": "best-fan/iptv-sources:cn_cctv.m3u8",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV3",
+  "line": 7,
+  "url": "http://60.187.246.34:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV3",
+  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
@@ -242,16 +232,6 @@
  {
   "channel": "CCTV4",
   "line": 2,
-  "url": "http://183.129.255.66:8480/hls/4/index.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV4",
-  "origin": "best-fan/iptv-sources:cn_cctv.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV4",
-  "line": 3,
   "url": "http://222.223.41.27:8888/hls/4/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -261,7 +241,7 @@
  },
  {
   "channel": "CCTV4",
-  "line": 4,
+  "line": 3,
   "url": "http://144.123.165.186:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -271,12 +251,22 @@
  },
  {
   "channel": "CCTV4",
-  "line": 5,
+  "line": 4,
   "url": "http://120.40.39.246:352/newlive/live/hls/4/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "CCTV4",
   "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV4",
+  "line": 5,
+  "url": "http://183.129.255.66:8480/hls/4/index.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV4",
+  "origin": "best-fan/iptv-sources:cn_cctv.m3u8",
   "checked_at": "2026-12-07"
  },
  {
@@ -392,16 +382,6 @@
  {
   "channel": "CCTV7",
   "line": 2,
-  "url": "http://60.187.246.34:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV7",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV7",
-  "line": 3,
   "url": "http://222.71.55.147:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -411,8 +391,18 @@
  },
  {
   "channel": "CCTV7",
-  "line": 4,
+  "line": 3,
   "url": "http://222.71.55.147:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV7",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV7",
+  "line": 4,
+  "url": "http://60.187.246.34:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "CCTV7",
@@ -427,16 +417,6 @@
   "resolution": "1920x1080",
   "identity": "unverified",
   "origin": "dickens0904/crab-tv-live:merged.m3u",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV7",
-  "line": 6,
-  "url": "http://144.123.165.186:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
@@ -502,26 +482,6 @@
  {
   "channel": "CCTV9",
   "line": 3,
-  "url": "http://60.187.246.34:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV9",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV9",
-  "line": 4,
-  "url": "http://124.90.45.52:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV9",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV9",
-  "line": 5,
   "url": "http://222.223.41.27:8888/hls/9/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -531,7 +491,7 @@
  },
  {
   "channel": "CCTV9",
-  "line": 6,
+  "line": 4,
   "url": "http://58.54.146.106:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -541,7 +501,7 @@
  },
  {
   "channel": "CCTV9",
-  "line": 7,
+  "line": 5,
   "url": "http://110.72.84.47:808/hls/1/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -551,7 +511,7 @@
  },
  {
   "channel": "CCTV9",
-  "line": 8,
+  "line": 6,
   "url": "http://110.72.84.44:808/hls/1/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -560,18 +520,28 @@
   "checked_at": "2026-12-07"
  },
  {
-  "channel": "CCTV10",
-  "line": 1,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8",
+  "channel": "CCTV9",
+  "line": 7,
+  "url": "http://60.187.246.34:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "CCTV10",
-  "origin": "best-fan/iptv-sources:cn_cctv.m3u8",
+  "identity": "CCTV9",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV9",
+  "line": 8,
+  "url": "http://124.90.45.52:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV9",
+  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "CCTV10",
-  "line": 2,
+  "line": 1,
   "url": "http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -581,7 +551,7 @@
  },
  {
   "channel": "CCTV10",
-  "line": 3,
+  "line": 2,
   "url": "http://222.223.41.27:8888/hls/10/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -591,12 +561,22 @@
  },
  {
   "channel": "CCTV10",
-  "line": 4,
+  "line": 3,
   "url": "http://60.187.246.34:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "CCTV10",
   "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV10",
+  "line": 4,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV10",
+  "origin": "best-fan/iptv-sources:cn_cctv.m3u8",
   "checked_at": "2026-12-07"
  },
  {
@@ -632,16 +612,6 @@
  {
   "channel": "CCTV11",
   "line": 4,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/12/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV11",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV11",
-  "line": 5,
   "url": "http://222.71.55.147:85/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -651,7 +621,7 @@
  },
  {
   "channel": "CCTV11",
-  "line": 6,
+  "line": 5,
   "url": "http://222.71.55.147:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -661,11 +631,21 @@
  },
  {
   "channel": "CCTV11",
-  "line": 7,
+  "line": 6,
   "url": "http://118.193.115.2:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV11",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV11",
+  "line": 7,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/12/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV11",
   "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
@@ -712,6 +692,16 @@
  {
   "channel": "CCTV12",
   "line": 5,
+  "url": "http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV12",
+  "origin": "best-fan",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV12",
+  "line": 6,
   "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -760,16 +750,6 @@
   "checked_at": "2026-12-07"
  },
  {
-  "channel": "CCTV13",
-  "line": 5,
-  "url": "https://event.pull.hebtv.com/jishi/cp1.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "best-fan/iptv-sources:cn_cctv.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
   "channel": "CCTV14",
   "line": 1,
   "url": "http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -802,26 +782,6 @@
  {
   "channel": "CCTV14",
   "line": 4,
-  "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "CCTV14",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV14",
-  "line": 5,
-  "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "CCTV14",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV14",
-  "line": 6,
   "url": "http://112.46.85.60:8009/hls/14/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -831,7 +791,7 @@
  },
  {
   "channel": "CCTV14",
-  "line": 7,
+  "line": 5,
   "url": "http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -841,8 +801,28 @@
  },
  {
   "channel": "CCTV14",
-  "line": 8,
+  "line": 6,
   "url": "http://119.39.9.8:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "CCTV14",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV14",
+  "line": 7,
+  "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "CCTV14",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV14",
+  "line": 8,
+  "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
   "identity": "CCTV14",
@@ -892,16 +872,6 @@
  {
   "channel": "CCTV15",
   "line": 5,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/16/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV15",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV15",
-  "line": 6,
   "url": "http://222.71.55.147:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -911,7 +881,7 @@
  },
  {
   "channel": "CCTV15",
-  "line": 7,
+  "line": 6,
   "url": "http://222.71.55.147:85/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -921,8 +891,18 @@
  },
  {
   "channel": "CCTV15",
-  "line": 8,
+  "line": 7,
   "url": "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV15",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "CCTV15",
+  "line": 8,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/16/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "CCTV15",
@@ -1022,26 +1002,6 @@
  {
   "channel": "CCTV5+",
   "line": 3,
-  "url": "http://112.27.5.218:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV5+",
-  "origin": "dickens0904/crab-tv-live:merged.m3u",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV5+",
-  "line": 4,
-  "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "CCTV5+",
-  "origin": "v2",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV5+",
-  "line": 5,
   "url": "http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1051,7 +1011,7 @@
  },
  {
   "channel": "CCTV5+",
-  "line": 6,
+  "line": 4,
   "url": "http://61.138.99.166:10080/hls/16/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1061,7 +1021,7 @@
  },
  {
   "channel": "CCTV5+",
-  "line": 7,
+  "line": 5,
   "url": "http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1071,7 +1031,7 @@
  },
  {
   "channel": "CCTV5+",
-  "line": 8,
+  "line": 6,
   "url": "http://110.72.84.44:808/hls/14/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1080,12 +1040,22 @@
   "checked_at": "2026-12-07"
  },
  {
+  "channel": "CCTV5+",
+  "line": 7,
+  "url": "http://112.27.5.218:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "CCTV5+",
+  "origin": "dickens0904/crab-tv-live:merged.m3u",
+  "checked_at": "2026-12-07"
+ },
+ {
   "channel": "CCTV4K",
   "line": 1,
   "url": "http://107.150.60.122/live/cctv4k.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV4K",
   "origin": "dickens0904/crab-tv-live:merged.m3u",
   "checked_at": "2026-12-07"
  },
@@ -1095,7 +1065,7 @@
   "url": "http://198.204.228.26/live/cctv4k.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV4K",
   "origin": "dickens0904/crab-tv-live:merged.m3u",
   "checked_at": "2026-12-07"
  },
@@ -1105,23 +1075,13 @@
   "url": "http://104.152.209.49:8181/720p/cctv4k.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "CCTV4K",
   "origin": "dickens0904/crab-tv-live:merged.m3u",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "CCTV4K",
   "line": 4,
-  "url": "https://epg.pw/stream/ac8062ec9484078061d3bef507c15a423ac57ae4144e3fcc4b0a198dd420f911.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "v2",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "CCTV4K",
-  "line": 5,
   "url": "http://107.150.52.50:82/live/cctv4k.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -1142,6 +1102,16 @@
  {
   "channel": "湖南卫视",
   "line": 2,
+  "url": "http://221.226.51.220:50081/newlive/live/hls/29/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "湖南卫视",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "湖南卫视",
+  "line": 3,
   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "3840x2160",
@@ -1151,7 +1121,7 @@
  },
  {
   "channel": "湖南卫视",
-  "line": 3,
+  "line": 4,
   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "3840x2160",
@@ -1161,27 +1131,7 @@
  },
  {
   "channel": "湖南卫视",
-  "line": 4,
-  "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1280x720",
-  "identity": "湖南卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "湖南卫视",
   "line": 5,
-  "url": "http://221.226.51.220:50081/newlive/live/hls/29/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "湖南卫视",
-  "line": 6,
   "url": "http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1330,16 +1280,6 @@
   "checked_at": "2026-12-07"
  },
  {
-  "channel": "江苏卫视",
-  "line": 7,
-  "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1280x720",
-  "identity": "unverified",
-  "origin": "best-fan",
-  "checked_at": "2026-12-07"
- },
- {
   "channel": "东方卫视",
   "line": 1,
   "url": "http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -1362,26 +1302,6 @@
  {
   "channel": "东方卫视",
   "line": 3,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/22/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "东方卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "东方卫视",
-  "line": 4,
-  "url": "http://112.46.85.60:8009/hls/31/index.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "东方卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "东方卫视",
-  "line": 5,
   "url": "http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1391,8 +1311,28 @@
  },
  {
   "channel": "东方卫视",
-  "line": 6,
+  "line": 4,
   "url": "http://120.40.39.246:352/newlive/live/hls/20/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "东方卫视",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "东方卫视",
+  "line": 5,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/22/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "东方卫视",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "东方卫视",
+  "line": 6,
+  "url": "http://112.46.85.60:8009/hls/31/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "东方卫视",
@@ -1412,16 +1352,6 @@
  {
   "channel": "北京卫视",
   "line": 1,
-  "url": "http://183.11.239.36:808/hls/41/index.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "北京卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "北京卫视",
-  "line": 2,
   "url": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1431,7 +1361,7 @@
  },
  {
   "channel": "北京卫视",
-  "line": 3,
+  "line": 2,
   "url": "http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -1441,17 +1371,17 @@
  },
  {
   "channel": "北京卫视",
-  "line": 4,
-  "url": "http://120.76.248.139/live/bfgd/4200000083.m3u8",
+  "line": 3,
+  "url": "http://183.11.239.36:808/hls/41/index.m3u8",
   "cloud_result": "cloud_alive",
-  "resolution": null,
+  "resolution": "1920x1080",
   "identity": "北京卫视",
   "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "北京卫视",
-  "line": 5,
+  "line": 4,
   "url": "http://61.136.172.236:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -1532,7 +1462,7 @@
  {
   "channel": "山东卫视",
   "line": 1,
-  "url": "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "山东卫视",
@@ -1542,7 +1472,7 @@
  {
   "channel": "山东卫视",
   "line": 2,
-  "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "url": "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "山东卫视",
@@ -1612,36 +1542,6 @@
  {
   "channel": "安徽卫视",
   "line": 4,
-  "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "安徽卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "安徽卫视",
-  "line": 5,
-  "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "安徽卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "安徽卫视",
-  "line": 6,
-  "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "安徽卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "安徽卫视",
-  "line": 7,
   "url": "http://119.39.9.8:9901/tsfile/live/0130_1.m3u8?key=txiptv",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -1651,8 +1551,38 @@
  },
  {
   "channel": "安徽卫视",
-  "line": 8,
+  "line": 5,
   "url": "http://119.39.9.8:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "安徽卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "安徽卫视",
+  "line": 6,
+  "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "安徽卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "安徽卫视",
+  "line": 7,
+  "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "安徽卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "安徽卫视",
+  "line": 8,
+  "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
   "identity": "安徽卫视",
@@ -1662,21 +1592,21 @@
  {
   "channel": "四川卫视",
   "line": 1,
-  "url": "http://60.187.246.34:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "四川卫视",
-  "origin": "dickens0904/crab-tv-live:merged.m3u",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "四川卫视",
-  "line": 2,
   "url": "http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "四川卫视",
   "origin": "best-fan/iptv-sources:cn_province.m3u8",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "四川卫视",
+  "line": 2,
+  "url": "http://144.123.165.186:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "四川卫视",
+  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
@@ -1782,6 +1712,16 @@
  {
   "channel": "河南卫视",
   "line": 5,
+  "url": "http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "河南卫视",
+  "origin": "dickens0904/crab-tv-live:merged.m3u",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "河南卫视",
+  "line": 6,
   "url": "http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -1791,7 +1731,7 @@
  },
  {
   "channel": "河南卫视",
-  "line": 6,
+  "line": 7,
   "url": "http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -1801,22 +1741,12 @@
  },
  {
   "channel": "河南卫视",
-  "line": 7,
+  "line": 8,
   "url": "http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
   "identity": "河南卫视",
   "origin": "best-fan",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "河南卫视",
-  "line": 8,
-  "url": "http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "unverified",
-  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
@@ -1902,36 +1832,6 @@
  {
   "channel": "江西卫视",
   "line": 1,
-  "url": "http://60.187.246.34:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "江西卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "江西卫视",
-  "line": 2,
-  "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "江西卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "江西卫视",
-  "line": 3,
-  "url": "http://118.193.115.2:9901/tsfile/live/0138_1.m3u8?key=txiptv",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "江西卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "江西卫视",
-  "line": 4,
   "url": "http://59.39.89.130:60901/tsfile/live/0125_10.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1941,27 +1841,37 @@
  },
  {
   "channel": "江西卫视",
-  "line": 5,
-  "url": "http://183.11.239.36:808/hls/44/index.m3u8",
+  "line": 2,
+  "url": "http://60.187.246.34:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
+  "identity": "江西卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "江西卫视",
+  "line": 3,
+  "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "江西卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "江西卫视",
+  "line": 4,
+  "url": "http://118.193.115.2:9901/tsfile/live/0138_1.m3u8?key=txiptv",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "江西卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "辽宁卫视",
   "line": 1,
-  "url": "http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "辽宁卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "辽宁卫视",
-  "line": 2,
   "url": "http://144.123.165.186:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1971,17 +1881,7 @@
  },
  {
   "channel": "辽宁卫视",
-  "line": 3,
-  "url": "http://58.54.146.106:85/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "辽宁卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "辽宁卫视",
-  "line": 4,
+  "line": 2,
   "url": "http://221.7.175.154:8445/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -1991,17 +1891,7 @@
  },
  {
   "channel": "辽宁卫视",
-  "line": 5,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/26/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "辽宁卫视",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "辽宁卫视",
-  "line": 6,
+  "line": 3,
   "url": "http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2011,7 +1901,7 @@
  },
  {
   "channel": "辽宁卫视",
-  "line": 7,
+  "line": 4,
   "url": "http://59.39.89.130:60901/tsfile/live/0125_13.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2021,7 +1911,7 @@
  },
  {
   "channel": "辽宁卫视",
-  "line": 8,
+  "line": 5,
   "url": "http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2030,18 +1920,18 @@
   "checked_at": "2026-12-07"
  },
  {
-  "channel": "黑龙江卫视",
-  "line": 1,
-  "url": "http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "channel": "辽宁卫视",
+  "line": 6,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/26/live.m3u8",
   "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "黑龙江卫视",
-  "origin": "v5-refill",
+  "resolution": "1920x1080",
+  "identity": "辽宁卫视",
+  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "黑龙江卫视",
-  "line": 2,
+  "line": 1,
   "url": "http://119.39.9.8:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2051,7 +1941,7 @@
  },
  {
   "channel": "黑龙江卫视",
-  "line": 3,
+  "line": 2,
   "url": "http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2061,7 +1951,7 @@
  },
  {
   "channel": "黑龙江卫视",
-  "line": 4,
+  "line": 3,
   "url": "http://218.104.239.114:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2071,7 +1961,7 @@
  },
  {
   "channel": "黑龙江卫视",
-  "line": 5,
+  "line": 4,
   "url": "http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2081,7 +1971,7 @@
  },
  {
   "channel": "黑龙江卫视",
-  "line": 6,
+  "line": 5,
   "url": "http://36.136.38.87:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2091,7 +1981,7 @@
  },
  {
   "channel": "黑龙江卫视",
-  "line": 7,
+  "line": 6,
   "url": "http://60.187.246.34:85/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2101,12 +1991,12 @@
  },
  {
   "channel": "黑龙江卫视",
-  "line": 8,
-  "url": "http://120.76.248.139/live/bfgd/4200000095.m3u8",
+  "line": 7,
+  "url": "http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "WangMCweijia/m3u-auto:out/live.m3u",
+  "resolution": null,
+  "identity": "黑龙江卫视",
+  "origin": "v5-refill",
   "checked_at": "2026-12-07"
  },
  {
@@ -2132,16 +2022,6 @@
  {
   "channel": "吉林卫视",
   "line": 3,
-  "url": "http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "720x576",
-  "identity": "吉林卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "吉林卫视",
-  "line": 4,
   "url": "http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2151,7 +2031,7 @@
  },
  {
   "channel": "吉林卫视",
-  "line": 5,
+  "line": 4,
   "url": "http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2161,12 +2041,22 @@
  },
  {
   "channel": "吉林卫视",
-  "line": 6,
+  "line": 5,
   "url": "http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
   "identity": "吉林卫视",
   "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "吉林卫视",
+  "line": 6,
+  "url": "http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "720x576",
+  "identity": "吉林卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
   "checked_at": "2026-12-07"
  },
  {
@@ -2262,16 +2152,6 @@
  {
   "channel": "山西卫视",
   "line": 2,
-  "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "720x576",
-  "identity": "山西卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "山西卫视",
-  "line": 3,
   "url": "http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2281,7 +2161,7 @@
  },
  {
   "channel": "山西卫视",
-  "line": 4,
+  "line": 3,
   "url": "http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2291,7 +2171,7 @@
  },
  {
   "channel": "山西卫视",
-  "line": 5,
+  "line": 4,
   "url": "http://183.11.239.36:808/hls/59/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2342,7 +2222,7 @@
  {
   "channel": "甘肃卫视",
   "line": 1,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/46/live.m3u8",
+  "url": "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "甘肃卫视",
@@ -2352,7 +2232,7 @@
  {
   "channel": "甘肃卫视",
   "line": 2,
-  "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+  "url": "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
   "identity": "甘肃卫视",
@@ -2382,46 +2262,26 @@
  {
   "channel": "甘肃卫视",
   "line": 5,
-  "url": "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv&playlive=1&authid=0",
+  "url": "http://58.56.162.102:4466/newlive/live/hls/46/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "甘肃卫视",
   "origin": "dickens0904/crab-tv-live:merged.m3u",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "甘肃卫视",
   "line": 6,
-  "url": "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv",
+  "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "甘肃卫视",
-  "line": 7,
-  "url": "http://183.11.239.36:808/hls/119/index.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
+  "identity": "甘肃卫视",
   "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "青海卫视",
   "line": 1,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "青海卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "青海卫视",
-  "line": 2,
   "url": "http://118.193.115.2:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2431,7 +2291,7 @@
  },
  {
   "channel": "青海卫视",
-  "line": 3,
+  "line": 2,
   "url": "http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2441,7 +2301,7 @@
  },
  {
   "channel": "青海卫视",
-  "line": 4,
+  "line": 3,
   "url": "http://120.198.86.186:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2451,7 +2311,7 @@
  },
  {
   "channel": "青海卫视",
-  "line": 5,
+  "line": 4,
   "url": "http://113.25.252.226:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2461,7 +2321,7 @@
  },
  {
   "channel": "青海卫视",
-  "line": 6,
+  "line": 5,
   "url": "http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2471,12 +2331,12 @@
  },
  {
   "channel": "青海卫视",
-  "line": 7,
-  "url": "http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "line": 6,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
+  "identity": "青海卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
   "checked_at": "2026-12-07"
  },
  {
@@ -2502,6 +2362,16 @@
  {
   "channel": "宁夏卫视",
   "line": 3,
+  "url": "http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "宁夏卫视",
+  "origin": "crab-tv-live",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "宁夏卫视",
+  "line": 4,
   "url": "http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2511,7 +2381,7 @@
  },
  {
   "channel": "宁夏卫视",
-  "line": 4,
+  "line": 5,
   "url": "http://183.11.239.36:808/hls/106/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2521,32 +2391,12 @@
  },
  {
   "channel": "宁夏卫视",
-  "line": 5,
+  "line": 6,
   "url": "http://113.25.252.226:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
   "identity": "宁夏卫视",
   "origin": "best-fan",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "宁夏卫视",
-  "line": 6,
-  "url": "http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "宁夏卫视",
-  "line": 7,
-  "url": "http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
   "checked_at": "2026-12-07"
  },
  {
@@ -2682,16 +2532,6 @@
  {
   "channel": "贵州卫视",
   "line": 1,
-  "url": "http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "贵州卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "贵州卫视",
-  "line": 2,
   "url": "http://59.39.89.130:60901/tsfile/live/0125_15.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2701,7 +2541,7 @@
  },
  {
   "channel": "贵州卫视",
-  "line": 3,
+  "line": 2,
   "url": "http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -2711,37 +2551,7 @@
  },
  {
   "channel": "贵州卫视",
-  "line": 4,
-  "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "贵州卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "贵州卫视",
-  "line": 5,
-  "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "贵州卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "贵州卫视",
-  "line": 6,
-  "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "贵州卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "贵州卫视",
-  "line": 7,
+  "line": 3,
   "url": "http://119.39.9.8:9901/tsfile/live/0120_1.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2751,8 +2561,48 @@
  },
  {
   "channel": "贵州卫视",
-  "line": 8,
+  "line": 4,
   "url": "http://119.39.9.8:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "贵州卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "贵州卫视",
+  "line": 5,
+  "url": "http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "贵州卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "贵州卫视",
+  "line": 6,
+  "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "贵州卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "贵州卫视",
+  "line": 7,
+  "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "贵州卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "贵州卫视",
+  "line": 8,
+  "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
   "identity": "贵州卫视",
@@ -2842,16 +2692,6 @@
  {
   "channel": "海南卫视",
   "line": 4,
-  "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "crab-tv-live",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "海南卫视",
-  "line": 5,
   "url": "https://live.v1.mk/api/bestv.php?id=hainanwshd8m/8000000",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -2912,16 +2752,6 @@
  {
   "channel": "天津卫视",
   "line": 2,
-  "url": "http://60.187.246.34:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "天津卫视",
-  "origin": "best-fan",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "天津卫视",
-  "line": 3,
   "url": "http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2931,10 +2761,20 @@
  },
  {
   "channel": "天津卫视",
-  "line": 4,
+  "line": 3,
   "url": "http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
+  "identity": "天津卫视",
+  "origin": "best-fan",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "天津卫视",
+  "line": 4,
+  "url": "http://60.187.246.34:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
   "identity": "天津卫视",
   "origin": "best-fan",
   "checked_at": "2026-12-07"
@@ -2962,16 +2802,6 @@
  {
   "channel": "深圳卫视",
   "line": 1,
-  "url": "http://222.169.85.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "深圳卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "深圳卫视",
-  "line": 2,
   "url": "http://120.238.94.82:9901/tsfile/live/1065_1.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2981,7 +2811,7 @@
  },
  {
   "channel": "深圳卫视",
-  "line": 3,
+  "line": 2,
   "url": "http://58.56.162.102:4466/newlive/live/hls/24/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -2991,7 +2821,7 @@
  },
  {
   "channel": "深圳卫视",
-  "line": 4,
+  "line": 3,
   "url": "http://124.90.45.52:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -3001,17 +2831,17 @@
  },
  {
   "channel": "深圳卫视",
-  "line": 5,
-  "url": "http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8",
+  "line": 4,
+  "url": "http://222.169.85.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
-  "identity": "unverified",
-  "origin": "dickens0904/crab-tv-live:merged.m3u",
+  "identity": "深圳卫视",
+  "origin": "best-fan/iptv-sources:cn_province.m3u8",
   "checked_at": "2026-12-07"
  },
  {
   "channel": "深圳卫视",
-  "line": 6,
+  "line": 5,
   "url": "http://183.11.239.36:808/hls/45/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -3022,16 +2852,6 @@
  {
   "channel": "东南卫视",
   "line": 1,
-  "url": "http://60.187.246.34:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "东南卫视",
-  "origin": "dickens0904/crab-tv-live:merged.m3u",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "东南卫视",
-  "line": 2,
   "url": "http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -3041,7 +2861,7 @@
  },
  {
   "channel": "东南卫视",
-  "line": 3,
+  "line": 2,
   "url": "http://61.138.99.166:10080/hls/88/index.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -3051,17 +2871,7 @@
  },
  {
   "channel": "东南卫视",
-  "line": 4,
-  "url": "http://112.27.5.218:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": null,
-  "identity": "东南卫视",
-  "origin": "v5-refill",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "东南卫视",
-  "line": 5,
+  "line": 3,
   "url": "http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -3071,7 +2881,7 @@
  },
  {
   "channel": "东南卫视",
-  "line": 6,
+  "line": 4,
   "url": "http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -3081,7 +2891,7 @@
  },
  {
   "channel": "东南卫视",
-  "line": 7,
+  "line": 5,
   "url": "http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
@@ -3091,8 +2901,28 @@
  },
  {
   "channel": "东南卫视",
-  "line": 8,
+  "line": 6,
   "url": "http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": null,
+  "identity": "东南卫视",
+  "origin": "v5-refill",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "东南卫视",
+  "line": 7,
+  "url": "http://60.187.246.34:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "cloud_result": "cloud_alive",
+  "resolution": "1920x1080",
+  "identity": "东南卫视",
+  "origin": "dickens0904/crab-tv-live:merged.m3u",
+  "checked_at": "2026-12-07"
+ },
+ {
+  "channel": "东南卫视",
+  "line": 8,
+  "url": "http://112.27.5.218:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": null,
   "identity": "东南卫视",
@@ -3122,16 +2952,6 @@
  {
   "channel": "西藏卫视",
   "line": 3,
-  "url": "http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "cloud_result": "cloud_alive",
-  "resolution": "1920x1080",
-  "identity": "西藏卫视",
-  "origin": "best-fan/iptv-sources:cn_province.m3u8",
-  "checked_at": "2026-12-07"
- },
- {
-  "channel": "西藏卫视",
-  "line": 4,
   "url": "http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "1920x1080",
@@ -3141,7 +2961,7 @@
  },
  {
   "channel": "西藏卫视",
-  "line": 5,
+  "line": 4,
   "url": "http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
@@ -3151,7 +2971,7 @@
  },
  {
   "channel": "西藏卫视",
-  "line": 6,
+  "line": 5,
   "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
   "cloud_result": "cloud_alive",
   "resolution": "720x576",
