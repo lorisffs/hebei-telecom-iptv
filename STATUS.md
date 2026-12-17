@@ -1,8 +1,8 @@
 # 源状态（云端复检）
 
-- 复检日期：2026-12-17（Asia/Shanghai）
+- 复检日期：2026-12-18（Asia/Shanghai）
 - 复检位置：云端境外出口。云端验活只证明源从境外出口活着，不保证河北电信家里晚高峰不卡；家里实测结果优先。
-- 总计：51 个频道、305 条源；云端验活 243 条（其中 1920 宽及以上 150 条）、半验活 8 条、云端被拦（家里试）3 条、云端确认失效 51 条。
+- 总计：51 个频道、305 条源；云端验活 248 条（其中 1920 宽及以上 154 条）、半验活 4 条、云端被拦（家里试）3 条、云端确认失效 50 条。
 - 验活标准：播放列表和至少一个视频分片都真实返回，才算云端验活。分辨率优先取分片实测值，无实测时取播放列表声明值，sources.json 的 res_source 字段标明来源。
 - 每台顺序：验活源按分辨率从高到低（1080p 在前），其后半验活与家里试后备。
 
@@ -19,20 +19,20 @@
 | CCTV7 | 1 | 1 | 1 | 0 | 3 |
 | CCTV8 | 4 | 4 | 0 | 0 | 0 |
 | CCTV9 | 5 | 5 | 0 | 0 | 3 |
-| CCTV10 | 2 | 2 | 1 | 0 | 1 |
+| CCTV10 | 3 | 3 | 0 | 0 | 1 |
 | CCTV11 | 5 | 5 | 0 | 0 | 2 |
 | CCTV12 | 4 | 4 | 0 | 0 | 2 |
 | CCTV13 | 2 | 2 | 0 | 0 | 2 |
-| CCTV14 | 5 | 2 | 0 | 0 | 3 |
+| CCTV14 | 6 | 2 | 0 | 0 | 2 |
 | CCTV15 | 6 | 6 | 0 | 0 | 2 |
 | CCTV16 | 2 | 1 | 0 | 1 | 0 |
 | CCTV17 | 3 | 3 | 0 | 0 | 1 |
-| CCTV5+ | 5 | 5 | 1 | 0 | 1 |
+| CCTV5+ | 6 | 6 | 0 | 0 | 1 |
 | CCTV4K | 3 | 3 | 0 | 1 | 0 |
-| 湖南卫视 | 5 | 5 | 0 | 0 | 0 |
+| 湖南卫视 | 4 | 4 | 1 | 0 | 0 |
 | 浙江卫视 | 8 | 7 | 0 | 0 | 0 |
 | 江苏卫视 | 6 | 5 | 0 | 0 | 0 |
-| 东方卫视 | 6 | 6 | 1 | 0 | 0 |
+| 东方卫视 | 6 | 6 | 0 | 0 | 1 |
 | 北京卫视 | 4 | 2 | 0 | 0 | 0 |
 | 广东卫视 | 7 | 4 | 0 | 0 | 0 |
 | 山东卫视 | 5 | 5 | 0 | 0 | 0 |
@@ -41,21 +41,21 @@
 | 河南卫视 | 8 | 5 | 0 | 0 | 0 |
 | 湖北卫视 | 6 | 1 | 0 | 0 | 2 |
 | 江西卫视 | 3 | 3 | 0 | 0 | 1 |
-| 辽宁卫视 | 5 | 5 | 0 | 0 | 1 |
+| 辽宁卫视 | 4 | 4 | 1 | 0 | 1 |
 | 黑龙江卫视 | 6 | 0 | 0 | 0 | 1 |
 | 吉林卫视 | 6 | 2 | 0 | 0 | 0 |
 | 河北卫视 | 8 | 2 | 0 | 0 | 0 |
-| 山西卫视 | 3 | 1 | 1 | 0 | 0 |
-| 陕西卫视 | 3 | 1 | 0 | 0 | 1 |
+| 山西卫视 | 4 | 1 | 0 | 0 | 0 |
+| 陕西卫视 | 2 | 1 | 0 | 0 | 2 |
 | 甘肃卫视 | 6 | 4 | 0 | 0 | 0 |
-| 青海卫视 | 4 | 0 | 2 | 0 | 0 |
+| 青海卫视 | 6 | 1 | 0 | 0 | 0 |
 | 宁夏卫视 | 4 | 1 | 0 | 0 | 2 |
-| 新疆卫视 | 3 | 0 | 0 | 0 | 2 |
+| 新疆卫视 | 2 | 0 | 1 | 0 | 2 |
 | 云南卫视 | 8 | 1 | 0 | 0 | 0 |
 | 贵州卫视 | 8 | 2 | 0 | 0 | 0 |
-| 广西卫视 | 3 | 1 | 0 | 0 | 2 |
+| 广西卫视 | 5 | 3 | 0 | 0 | 0 |
 | 海南卫视 | 3 | 3 | 0 | 1 | 0 |
-| 重庆卫视 | 2 | 2 | 1 | 0 | 1 |
+| 重庆卫视 | 3 | 3 | 0 | 0 | 1 |
 | 天津卫视 | 4 | 3 | 0 | 0 | 2 |
 | 深圳卫视 | 5 | 4 | 0 | 0 | 0 |
 | 东南卫视 | 7 | 1 | 0 | 0 | 1 |
@@ -87,12 +87,12 @@
 - CCTV13：<urlopen error [Errno 111] Connection refused>
 - CCTV13：<urlopen error [Errno 111] Connection refused>
 - CCTV14：<urlopen error [Errno 111] Connection refused>
-- CCTV14：{"timestamp":"2026-12-17T08:58:59.695+0800","status":404,"error":"Not Found","message":"Not Found","path":"/tsfile/live/
-- CCTV14：{"timestamp":"2026-12-17T08:59:00.078+0800","status":404,"error":"Not Found","message":"Not Found","path":"/tsfile/live/
+- CCTV14：<urlopen error timed out>
 - CCTV15：<urlopen error [Errno 111] Connection refused>
 - CCTV15：<urlopen error [Errno 111] Connection refused>
 - CCTV17：<urlopen error [Errno 111] Connection refused>
 - CCTV5+：<urlopen error timed out>
+- 东方卫视：<urlopen error timed out>
 - 四川卫视：<urlopen error timed out>
 - 四川卫视：<urlopen error timed out>
 - 湖北卫视：<urlopen error timed out>
@@ -101,12 +101,11 @@
 - 辽宁卫视：<urlopen error timed out>
 - 黑龙江卫视：<urlopen error timed out>
 - 陕西卫视：<urlopen error [Errno 111] Connection refused>
+- 陕西卫视：<urlopen error timed out>
 - 宁夏卫视：<urlopen error [Errno 111] Connection refused>
 - 宁夏卫视：<urlopen error [Errno 111] Connection refused>
 - 新疆卫视：<urlopen error [Errno 111] Connection refused>
 - 新疆卫视：<urlopen error [Errno 111] Connection refused>
-- 广西卫视：timed out
-- 广西卫视：timed out
 - 重庆卫视：<urlopen error timed out>
 - 天津卫视：<urlopen error timed out>
 - 天津卫视：<urlopen error timed out>
