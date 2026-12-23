@@ -7,9 +7,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.13,
+    "sec": 0.46,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV1",
@@ -19,21 +19,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV1",
     "label": "CCTV1",
     "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": null,
-    "sec": 2.15,
-    "detail": "segment status=None bytes=61",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 1.53,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV1",
@@ -43,9 +43,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.06,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV1",
@@ -55,9 +55,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.48,
+    "sec": 0.47,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV1",
@@ -69,19 +69,19 @@
     "http": 206,
     "sec": 0.46,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV1",
     "label": "CCTV1",
     "url": "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.33,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -91,9 +91,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.43,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -105,7 +105,7 @@
     "http": 206,
     "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -115,9 +115,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.5,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -129,7 +129,7 @@
     "http": 206,
     "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -139,9 +139,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -153,7 +153,7 @@
     "http": null,
     "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
@@ -163,21 +163,21 @@
     "resolution": null,
     "res_source": null,
     "http": null,
-    "sec": 27.02,
+    "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV2",
     "label": "CCTV2",
     "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": null,
     "res_source": null,
-    "http": 206,
-    "sec": 0.39,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 7.42,
+    "detail": "segment status=None bytes=9",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
@@ -187,9 +187,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.75,
+    "sec": 0.77,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
@@ -199,9 +199,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
@@ -211,9 +211,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.44,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
@@ -225,7 +225,7 @@
     "http": 206,
     "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
@@ -235,21 +235,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.48,
+    "sec": 0.47,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
     "label": "CCTV3",
     "url": "http://222.223.41.27:8888/hls/3/index.m3u8",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 404,
-    "sec": 0.51,
-    "detail": "segment status=404 bytes=1952",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.42,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV3",
@@ -261,7 +261,7 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4",
@@ -271,9 +271,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4",
@@ -283,9 +283,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.55,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4",
@@ -295,9 +295,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.5,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4",
@@ -307,9 +307,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 3.07,
+    "sec": 0.53,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4",
@@ -319,9 +319,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.83,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5",
@@ -331,9 +331,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.54,
+    "sec": 0.46,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5",
@@ -343,9 +343,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 1.09,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5",
@@ -355,9 +355,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.41,
-    "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5",
@@ -367,9 +367,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.0,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5",
@@ -379,9 +379,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.36,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5",
@@ -391,21 +391,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV6",
     "label": "CCTV6",
     "url": "http://183.129.255.66:8480/hls/7/index.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.43,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": 404,
+    "sec": 0.39,
+    "detail": "segment status=404 bytes=1952",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV6",
@@ -415,9 +415,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.83,
+    "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV6",
@@ -427,9 +427,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.39,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV6",
@@ -439,9 +439,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.44,
+    "sec": 0.41,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV7",
@@ -451,9 +451,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.57,
+    "sec": 0.58,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV7",
@@ -463,9 +463,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.41,
+    "sec": 0.39,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV7",
@@ -475,9 +475,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.43,
+    "sec": 0.39,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV7",
@@ -487,9 +487,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.01,
+    "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV7",
@@ -499,9 +499,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.49,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV8",
@@ -513,7 +513,7 @@
     "http": 206,
     "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV8",
@@ -523,33 +523,33 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.82,
+    "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV8",
     "label": "CCTV8",
     "url": "http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": null,
-    "sec": 27.03,
-    "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.4,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV8",
     "label": "CCTV8",
     "url": "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": null,
-    "sec": 27.34,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -559,9 +559,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -571,9 +571,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.74,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -583,9 +583,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.46,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -595,9 +595,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -607,9 +607,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
-    "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -619,9 +619,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.01,
+    "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -631,9 +631,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV9",
@@ -643,9 +643,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV10",
@@ -655,9 +655,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV10",
@@ -667,9 +667,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV10",
@@ -681,19 +681,19 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV10",
     "label": "CCTV10",
     "url": "http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.45,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
@@ -703,21 +703,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
     "label": "CCTV11",
     "url": "http://222.223.41.27:8888/hls/11/index.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
+    "http": 404,
     "sec": 0.44,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "detail": "segment status=404 bytes=1952",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
@@ -727,9 +727,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.6,
+    "sec": 0.58,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
@@ -739,9 +739,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
@@ -751,9 +751,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
+    "sec": 0.38,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
@@ -763,21 +763,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.43,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV11",
     "label": "CCTV11",
     "url": "http://58.56.162.102:4466/newlive/live/hls/12/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.46,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV12",
@@ -787,9 +787,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV12",
@@ -799,9 +799,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.49,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV12",
@@ -811,9 +811,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 1.41,
+    "sec": 0.42,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV12",
@@ -823,9 +823,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.44,
+    "sec": 0.42,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV12",
@@ -835,9 +835,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV12",
@@ -847,9 +847,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV13",
@@ -859,9 +859,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV13",
@@ -871,9 +871,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.12,
+    "sec": 0.8,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV13",
@@ -883,9 +883,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 1.45,
+    "sec": 0.39,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV13",
@@ -895,9 +895,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 2.46,
+    "sec": 0.38,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
@@ -907,21 +907,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
     "label": "CCTV14",
     "url": "http://222.223.41.27:8888/hls/14/index.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.46,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": 404,
+    "sec": 0.43,
+    "detail": "segment status=404 bytes=1952",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
@@ -931,21 +931,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.44,
+    "sec": 0.4,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
     "label": "CCTV14",
     "url": "http://112.46.85.60:8009/hls/14/index.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": null,
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": 404,
+    "sec": 0.4,
+    "detail": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>404 Not Found</h1></center>\r\n<hr>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
@@ -955,9 +955,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
@@ -967,33 +967,33 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
     "label": "CCTV14",
     "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.37,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV14",
     "label": "CCTV14",
     "url": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.32,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.97,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
@@ -1003,9 +1003,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.49,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
@@ -1015,9 +1015,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
@@ -1027,9 +1027,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.62,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
@@ -1039,9 +1039,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.83,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
@@ -1051,9 +1051,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
@@ -1063,33 +1063,33 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.36,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
     "label": "CCTV15",
     "url": "http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.4,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.41,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV15",
     "label": "CCTV15",
     "url": "http://58.56.162.102:4466/newlive/live/hls/16/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.47,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV16",
@@ -1099,9 +1099,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 404,
-    "sec": 0.41,
+    "sec": 0.4,
     "detail": "segment status=404 bytes=1952",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV16",
@@ -1111,9 +1111,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 1.51,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV16",
@@ -1123,9 +1123,9 @@
     "resolution": null,
     "res_source": null,
     "http": null,
-    "sec": 28.12,
+    "sec": 28.09,
     "detail": "unreachable from cloud egress; home test decides",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV17",
@@ -1137,19 +1137,19 @@
     "http": 206,
     "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV17",
     "label": "CCTV17",
     "url": "http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV17",
@@ -1159,9 +1159,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV17",
@@ -1171,9 +1171,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
@@ -1185,19 +1185,19 @@
     "http": 206,
     "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
     "label": "CCTV5+",
     "url": "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.41,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.01,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
@@ -1207,9 +1207,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.3,
+    "sec": 0.29,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
@@ -1219,9 +1219,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.43,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
@@ -1231,9 +1231,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.46,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
@@ -1243,21 +1243,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.02,
+    "sec": 27.01,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV5+",
     "label": "CCTV5+",
     "url": "http://112.27.5.218:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.32,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4K",
@@ -1267,9 +1267,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.0,
+    "sec": 0.97,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4K",
@@ -1279,9 +1279,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.2,
+    "sec": 0.97,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4K",
@@ -1291,9 +1291,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.54,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "CCTV4K",
@@ -1305,19 +1305,19 @@
     "http": 403,
     "sec": 0.1,
     "detail": "unreachable from cloud egress; home test decides",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖南卫视",
     "label": "湖南卫视",
     "url": "http://218.13.170.98:9901/tsfile/live/1001_1.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.4,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖南卫视",
@@ -1327,9 +1327,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖南卫视",
@@ -1339,9 +1339,9 @@
     "resolution": "3840x2160",
     "res_source": null,
     "http": 206,
-    "sec": 1.31,
+    "sec": 1.27,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖南卫视",
@@ -1351,21 +1351,21 @@
     "resolution": "3840x2160",
     "res_source": null,
     "http": 206,
-    "sec": 1.66,
+    "sec": 1.73,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖南卫视",
     "label": "湖南卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.46,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1375,9 +1375,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.43,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1387,9 +1387,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.5,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1399,9 +1399,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.56,
+    "sec": 0.53,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1411,9 +1411,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.93,
+    "sec": 1.1,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1423,9 +1423,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.5,
+    "sec": 0.52,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1435,9 +1435,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.02,
+    "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1447,9 +1447,9 @@
     "resolution": "1280x720",
     "res_source": null,
     "http": 206,
-    "sec": 0.74,
+    "sec": 0.76,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "浙江卫视",
@@ -1459,33 +1459,33 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 1.06,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江苏卫视",
     "label": "江苏卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/19/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 1.46,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江苏卫视",
     "label": "江苏卫视",
     "url": "http://218.13.170.98:9901/tsfile/live/1003_1.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.71,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.4,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江苏卫视",
@@ -1495,9 +1495,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.54,
+    "sec": 0.47,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江苏卫视",
@@ -1507,9 +1507,9 @@
     "resolution": "3840x2160",
     "res_source": null,
     "http": 200,
-    "sec": 1.66,
+    "sec": 1.65,
     "detail": "segment 262144B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江苏卫视",
@@ -1519,33 +1519,33 @@
     "resolution": "1280x720",
     "res_source": null,
     "http": 200,
-    "sec": 0.31,
+    "sec": 0.61,
     "detail": "direct media",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江苏卫视",
     "label": "江苏卫视",
     "url": "http://183.11.239.36:808/hls/38/index.m3u8",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 404,
-    "sec": 0.87,
-    "detail": "segment status=404 bytes=162",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.85,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
     "label": "东方卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
@@ -1555,9 +1555,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 97.02,
+    "sec": 1.12,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
@@ -1567,9 +1567,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.47,
+    "sec": 0.46,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
@@ -1579,21 +1579,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.66,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
     "label": "东方卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/22/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 1.43,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
@@ -1605,31 +1605,31 @@
     "http": 206,
     "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东方卫视",
     "label": "东方卫视",
     "url": "http://183.11.239.36:808/hls/114/index.m3u8",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 404,
-    "sec": 2.6,
-    "detail": "segment status=404 bytes=162",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.38,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "北京卫视",
     "label": "北京卫视",
     "url": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.41,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "北京卫视",
@@ -1641,7 +1641,7 @@
     "http": 206,
     "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "北京卫视",
@@ -1651,9 +1651,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "北京卫视",
@@ -1663,9 +1663,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
@@ -1675,9 +1675,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.48,
+    "sec": 0.51,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
@@ -1687,21 +1687,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
     "label": "广东卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/25/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.01,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
@@ -1711,9 +1711,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
@@ -1723,9 +1723,9 @@
     "resolution": null,
     "res_source": null,
     "http": 200,
-    "sec": 0.44,
+    "sec": 0.21,
     "detail": "direct media",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
@@ -1735,9 +1735,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.23,
+    "sec": 0.22,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广东卫视",
@@ -1747,21 +1747,21 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.34,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山东卫视",
     "label": "山东卫视",
     "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.39,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.42,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山东卫视",
@@ -1771,33 +1771,33 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山东卫视",
     "label": "山东卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/47/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 1.47,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山东卫视",
     "label": "山东卫视",
     "url": "http://183.11.239.36:808/hls/43/index.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.39,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": 404,
+    "sec": 0.38,
+    "detail": "segment status=404 bytes=162",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山东卫视",
@@ -1807,21 +1807,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
     "label": "安徽卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/21/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.43,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
@@ -1831,9 +1831,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.38,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
@@ -1843,9 +1843,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
@@ -1855,9 +1855,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
@@ -1867,57 +1867,57 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.43,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
     "label": "安徽卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
     "label": "安徽卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "安徽卫视",
     "label": "安徽卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
     "label": "四川卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.4,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1927,9 +1927,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.44,
+    "sec": 0.5,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1941,7 +1941,7 @@
     "http": null,
     "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1953,7 +1953,7 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1963,9 +1963,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1975,9 +1975,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1987,9 +1987,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "四川卫视",
@@ -1999,33 +1999,33 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
     "label": "河南卫视",
     "url": "http://27.129.145.110:4433/hls/33/index.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.46,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": 200,
+    "sec": 0.45,
+    "detail": "segment status=200 bytes=54",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
     "label": "河南卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.41,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.01,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
@@ -2035,21 +2035,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.51,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
     "label": "河南卫视",
     "url": "http://120.40.39.246:352/newlive/live/hls/38/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "half",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.74,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": 404,
+    "sec": 0.82,
+    "detail": "segment status=404 bytes=169",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
@@ -2059,9 +2059,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.46,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
@@ -2071,9 +2071,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
@@ -2083,9 +2083,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "sec": 0.4,
+    "detail": "segment 13160B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河南卫视",
@@ -2095,9 +2095,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.78,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2109,7 +2109,7 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2121,7 +2121,7 @@
     "http": null,
     "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2131,9 +2131,9 @@
     "resolution": null,
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2143,9 +2143,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 1.02,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2155,9 +2155,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.94,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2167,9 +2167,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.53,
+    "sec": 0.47,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2179,9 +2179,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.53,
+    "sec": 0.49,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "湖北卫视",
@@ -2191,9 +2191,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.53,
+    "sec": 0.52,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江西卫视",
@@ -2203,9 +2203,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江西卫视",
@@ -2215,21 +2215,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.01,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江西卫视",
     "label": "江西卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": null,
-    "sec": 24.37,
-    "detail": "segment status=None bytes=9",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.32,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "江西卫视",
@@ -2239,9 +2239,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "辽宁卫视",
@@ -2251,21 +2251,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.55,
+    "sec": 0.5,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "辽宁卫视",
     "label": "辽宁卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.44,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "辽宁卫视",
@@ -2277,7 +2277,7 @@
     "http": 206,
     "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "辽宁卫视",
@@ -2289,7 +2289,7 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "辽宁卫视",
@@ -2301,19 +2301,19 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "辽宁卫视",
     "label": "辽宁卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/26/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
@@ -2323,9 +2323,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 1.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
@@ -2335,9 +2335,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.54,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
@@ -2347,9 +2347,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
@@ -2361,7 +2361,7 @@
     "http": 206,
     "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
@@ -2371,9 +2371,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.44,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
@@ -2383,33 +2383,33 @@
     "resolution": null,
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "黑龙江卫视",
     "label": "黑龙江卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 12.03,
-    "detail": "segment status=None bytes=9",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "吉林卫视",
     "label": "吉林卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.4,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "吉林卫视",
@@ -2419,21 +2419,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.02,
+    "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "吉林卫视",
     "label": "吉林卫视",
     "url": "http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.4,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.4,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "吉林卫视",
@@ -2443,9 +2443,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "吉林卫视",
@@ -2457,19 +2457,19 @@
     "http": 206,
     "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "吉林卫视",
     "label": "吉林卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "720x576",
     "res_source": null,
-    "http": null,
-    "sec": 4.79,
-    "detail": "segment status=None bytes=9",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.35,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
@@ -2479,9 +2479,9 @@
     "resolution": "3840x2160",
     "res_source": null,
     "http": 206,
-    "sec": 2.13,
+    "sec": 1.15,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
@@ -2491,33 +2491,33 @@
     "resolution": "3840x2160",
     "res_source": null,
     "http": 206,
-    "sec": 1.93,
+    "sec": 1.18,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
     "label": "河北卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 4.02,
-    "detail": "segment status=None bytes=9",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
     "label": "河北卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 1.69,
-    "detail": "segment status=None bytes=9",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.32,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
@@ -2527,9 +2527,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
@@ -2541,7 +2541,7 @@
     "http": 206,
     "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
@@ -2551,9 +2551,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "河北卫视",
@@ -2563,9 +2563,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山西卫视",
@@ -2575,9 +2575,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山西卫视",
@@ -2587,21 +2587,21 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山西卫视",
     "label": "山西卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.41,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "山西卫视",
@@ -2611,9 +2611,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "陕西卫视",
@@ -2623,9 +2623,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.37,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "陕西卫视",
@@ -2635,9 +2635,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "陕西卫视",
@@ -2647,21 +2647,21 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "陕西卫视",
     "label": "陕西卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/29/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.46,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.01,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "甘肃卫视",
@@ -2671,9 +2671,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.43,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "甘肃卫视",
@@ -2683,9 +2683,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.46,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "甘肃卫视",
@@ -2695,9 +2695,9 @@
     "resolution": "1280x720",
     "res_source": null,
     "http": 206,
-    "sec": 2.58,
+    "sec": 1.15,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "甘肃卫视",
@@ -2707,33 +2707,33 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "甘肃卫视",
     "label": "甘肃卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/46/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "甘肃卫视",
     "label": "甘肃卫视",
     "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.45,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.39,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "青海卫视",
@@ -2743,9 +2743,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "青海卫视",
@@ -2755,9 +2755,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "青海卫视",
@@ -2767,9 +2767,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "青海卫视",
@@ -2779,33 +2779,33 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.46,
+    "sec": 0.6,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "青海卫视",
     "label": "青海卫视",
     "url": "http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "720x576",
     "res_source": null,
-    "http": null,
+    "http": 206,
     "sec": 0.41,
-    "detail": "segment status=None bytes=25",
-    "checked_at": "2026-12-23"
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "青海卫视",
     "label": "青海卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.45,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "宁夏卫视",
@@ -2815,9 +2815,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.41,
+    "sec": 0.39,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "宁夏卫视",
@@ -2827,9 +2827,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "宁夏卫视",
@@ -2839,21 +2839,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.46,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "宁夏卫视",
     "label": "宁夏卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.41,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "宁夏卫视",
@@ -2863,9 +2863,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "宁夏卫视",
@@ -2875,9 +2875,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.5,
+    "sec": 0.59,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "新疆卫视",
@@ -2887,9 +2887,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.37,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "新疆卫视",
@@ -2899,21 +2899,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
+    "sec": 0.4,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "新疆卫视",
     "label": "新疆卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/44/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.4,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.01,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "新疆卫视",
@@ -2923,21 +2923,21 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 1.44,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "新疆卫视",
     "label": "新疆卫视",
     "url": "http://218.13.170.98:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.4,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.4,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -2949,7 +2949,7 @@
     "http": null,
     "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -2959,9 +2959,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -2973,7 +2973,7 @@
     "http": 206,
     "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -2983,9 +2983,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -2995,9 +2995,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.46,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -3007,9 +3007,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -3019,9 +3019,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "云南卫视",
@@ -3031,9 +3031,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.43,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
@@ -3045,7 +3045,7 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
@@ -3055,9 +3055,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
@@ -3067,9 +3067,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
@@ -3079,69 +3079,69 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
     "label": "贵州卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
     "label": "贵州卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.37,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
     "label": "贵州卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.33,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.32,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "贵州卫视",
     "label": "贵州卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.34,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.32,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广西卫视",
     "label": "广西卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0113_2.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.43,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广西卫视",
@@ -3151,9 +3151,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.45,
+    "sec": 0.44,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广西卫视",
@@ -3163,9 +3163,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.47,
+    "sec": 0.48,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广西卫视",
@@ -3175,9 +3175,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.39,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "广西卫视",
@@ -3187,33 +3187,33 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.45,
+    "sec": 0.44,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "海南卫视",
     "label": "海南卫视",
     "url": "http://218.13.170.98:9901/tsfile/live/1020_1.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.39,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.4,
+    "detail": "timed out",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "海南卫视",
     "label": "海南卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/30/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.43,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "海南卫视",
@@ -3223,9 +3223,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "海南卫视",
@@ -3235,9 +3235,9 @@
     "resolution": null,
     "res_source": null,
     "http": null,
-    "sec": 27.97,
+    "sec": 27.6,
     "detail": "unreachable from cloud egress; home test decides",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "重庆卫视",
@@ -3247,21 +3247,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.44,
+    "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "重庆卫视",
     "label": "重庆卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "重庆卫视",
@@ -3273,19 +3273,19 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "重庆卫视",
     "label": "重庆卫视",
     "url": "http://183.11.239.36:808/hls/53/index.m3u8",
-    "cloud_result": "half",
+    "cloud_result": "cloud_alive",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 404,
-    "sec": 0.39,
-    "detail": "segment status=404 bytes=162",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.37,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "天津卫视",
@@ -3295,21 +3295,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "天津卫视",
     "label": "天津卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "天津卫视",
@@ -3319,9 +3319,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "天津卫视",
@@ -3333,7 +3333,7 @@
     "http": null,
     "sec": 27.03,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "天津卫视",
@@ -3343,9 +3343,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "天津卫视",
@@ -3355,9 +3355,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.37,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "深圳卫视",
@@ -3369,19 +3369,19 @@
     "http": 206,
     "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "深圳卫视",
     "label": "深圳卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/24/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.44,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.01,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "深圳卫视",
@@ -3393,7 +3393,7 @@
     "http": 206,
     "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "深圳卫视",
@@ -3403,9 +3403,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.45,
+    "sec": 0.46,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "深圳卫视",
@@ -3415,21 +3415,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
     "label": "东南卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.02,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
@@ -3439,9 +3439,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.44,
+    "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
@@ -3451,9 +3451,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.4,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
@@ -3463,9 +3463,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.41,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
@@ -3477,7 +3477,7 @@
     "http": 206,
     "sec": 0.42,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
@@ -3487,9 +3487,9 @@
     "resolution": null,
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.41,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
@@ -3499,21 +3499,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 27.03,
+    "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "东南卫视",
     "label": "东南卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": null,
     "res_source": null,
-    "http": null,
-    "sec": 27.35,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.31,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "西藏卫视",
@@ -3523,21 +3523,21 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.38,
+    "sec": 0.37,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "西藏卫视",
     "label": "西藏卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "1920x1080",
     "res_source": null,
-    "http": 206,
-    "sec": 0.42,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.03,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "西藏卫视",
@@ -3547,33 +3547,33 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.41,
+    "sec": 0.4,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "西藏卫视",
     "label": "西藏卫视",
     "url": "http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8",
-    "cloud_result": "cloud_alive",
+    "cloud_result": "dead",
     "resolution": "720x576",
     "res_source": null,
-    "http": 206,
-    "sec": 0.44,
-    "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "http": null,
+    "sec": 27.0,
+    "detail": "<urlopen error timed out>",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "西藏卫视",
     "label": "西藏卫视",
     "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "cloud_result": "dead",
+    "cloud_result": "cloud_alive",
     "resolution": "720x576",
     "res_source": null,
-    "http": null,
-    "sec": 27.34,
-    "detail": "timed out",
-    "checked_at": "2026-12-23"
+    "http": 206,
+    "sec": 0.32,
+    "detail": "segment 65536B",
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3585,7 +3585,7 @@
     "http": 200,
     "sec": 1.51,
     "detail": "segment 262144B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3595,9 +3595,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.4,
+    "sec": 0.38,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3607,9 +3607,9 @@
     "resolution": "1920x1080",
     "res_source": null,
     "http": null,
-    "sec": 0.42,
+    "sec": 0.39,
     "detail": "<urlopen error [Errno 111] Connection refused>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3619,9 +3619,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.42,
+    "sec": 0.45,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3631,9 +3631,9 @@
     "resolution": "720x576",
     "res_source": null,
     "http": 206,
-    "sec": 0.39,
+    "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3645,7 +3645,7 @@
     "http": null,
     "sec": 27.02,
     "detail": "<urlopen error timed out>",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   },
   {
     "channel": "内蒙古卫视",
@@ -3657,6 +3657,6 @@
     "http": 206,
     "sec": 0.38,
     "detail": "segment 65536B",
-    "checked_at": "2026-12-23"
+    "checked_at": "2026-12-24"
   }
 ]
