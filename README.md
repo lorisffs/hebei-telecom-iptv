@@ -75,6 +75,23 @@ https://raw.githubusercontent.com/lorisffs/hebei-telecom-iptv/main/home-test.m3u
 - 家里实测结果优先于云端结果：家里能播的排最前，家里确认死的会移除。
 - 源会自然失效，订阅地址不变，播放器刷新即可拿到新版。
 
+## 支持维护 / Support
+
+这个清单每天自动复检、删死源、核台标，订阅地址保持不变。如果它帮你省了找源的时间，欢迎打赏一点 BTC 支持继续维护，金额随意，不打赏也完全不影响使用。
+
+This playlist is rechecked daily (dead sources removed, channel logos verified) and the subscription URL stays the same. If it saves you time, a small BTC tip helps keep it maintained. Tipping is optional and never affects use.
+
+BTC（Bitcoin 网络 / Bitcoin network only）：
+
+```text
+3An4gbKcNvvr8rNNd3ouxy8SDED3yv3kfN
+```
+
+![BTC tip QR](btc-tip-qr.svg)
+
+请只往这个地址转 Bitcoin 网络的 BTC，不要转 ETH、USDT 等其他网络的币，转错无法找回。
+Please send BTC on the Bitcoin network only. Do not send ETH, USDT, or coins from other networks; wrong-network transfers cannot be recovered.
+
 ## 来源与说明
 
 - 主清单源池来自公开单播源整理与云端预筛；2026-12-03 扩源抓取自多个公开聚合池（best-fan/iptv-sources、Guovin iptv-api、CCSH/IPTV、dickens0904/crab-tv-live、WangMCweijia/m3u-auto、gchust/iptv-daily、stonearro/iptv-playlist、doulinwan/aptv-live、hujingguang/ChinaIPTV、cupid940322/iptv-playlist），逐条云端验活并实测分辨率后并入，感谢各原作者。
